@@ -1289,7 +1289,10 @@ function copyResultText() {
       document.getElementById('toast-message').textContent = msg;
       t.classList.remove('hidden'); t.classList.add('flex');
       setTimeout(() => { t.classList.add('hidden'); t.classList.remove('flex'); }, 2500);
-    }
+    } if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js?v=2.0').catch(() => {});
+}
+    
   </script>
 </body>
 </html>
