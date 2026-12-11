@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RadiDOSE v2 | حاسبة الجرعات الدوائية</title>
+  <link rel="manifest" href="./manifest.json?v=2.0" />
+  <meta name="theme-color" content="#0f766e" />
+  <style>
+    body { font-family: system-ui, Tahoma, Arial, sans-serif; margin: 0; background: #f8fafc; color: #0f172a; }
+    header { background: #0f766e; color: #fff; padding: 16px 20px; }
+    main { max-width: 780px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 20px; margin-bottom: 16px; }
+    label { display: block; font-weight: 700; margin-top: 12px; margin-bottom: 6px; }
+    input, select, button { width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid #cbd5e1; font-size: 15px; box-sizing: border-box; }
+    button { background: #0f766e; color: #fff; border: 0; font-weight: 700; margin-top: 16px; cursor: pointer; }
+    .result { background: #f0fdfa; border-color: #99f6e4; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 style="margin:0;font-size:20px;">RadiDOSE v2 — نسخة مستقلة</h1>
+  </header>
+  <main>
+    <div class="card">
+      <label for="weight">وزن المريض (كغ)</label>
+      <input id="weight" type="number" step="0.1" min="1" placeholder="مثال: 12" />
+
+      <label for="dose">الجرعة المطلوبة (ملغ / كغ / جرعة)</label>
+      <input id="dose" type="number" step="0.5" min="0.5" value="15" />
+
+      <label for="conc">التركيز (ملغ لكل 5 مل)</label>
+      <select id="conc">
+        <option value="120">120 ملغ / 5 مل</option>
+        <option value="250">250 ملغ / 5 مل</option>
+      </select>
+
+      <button type="button" onclick="calc()">احسب الجرعة</button>
+    </div>
+
+    <div id="out" class="card result" style="display:none;"></div>
+  </main>
+  <script>
+    function calc() {
+      const w = parseFloat(document.getElementById('weight').value);
+      const d = parseFloat(document.getElementById('dose').value);
+      const c = parseFloat(document.getElementById('conc').value);
+      const out = document.getElementById('out');
+      if (!w || w <= 0) { out.style.display = 'block'; out.textContent = 'أدخل وزناً صحيحاً.'; return; }
+      const totalMg = w * d;
+      const ml = (totalMg / c) * 5;
+      out.style.display = 'block';
+      out.textContent = `الجرعة: ${totalMg.toFixed(1)} ملغ (${ml.toFixed(1)} مل)`;
+    }
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js?v=2.0').catch(() => {});
+    }
+  </script>
+</body>
+</html>
