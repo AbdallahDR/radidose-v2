@@ -1,6 +1,6 @@
 {
-  "name": "RadiDOSE v2 — حاسبة الجرعات الدوائية",
-  "short_name": "RadiDOSE v2",
+  "name": "RadiDose — حاسبة الجرعات الدوائية",
+  "short_name": "RadiDose",
   "start_url": "/radidose-v2/",
   "scope": "/radidose-v2/",
   "display": "standalone",
