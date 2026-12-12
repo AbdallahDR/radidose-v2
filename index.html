@@ -627,14 +627,14 @@
         category: 'other',
         nameEn: 'Dexamethasone',
         nameAr: 'ديكساميثازون',
-        aliases: ['ديكساميثازون'],
+       aliases: ['ديكساميثازون', 'أوراديكسون', 'oradexon'],
         ddiKeys: ['steroid'],
         formulations: [
           { id: 'dex_0_5_5', label: 'شراب 0.5 ملغ / 5 مل', mg: 0.5, ml: 5 },
-          { id: 'dex_2_5', label: 'محلول 2 ملغ / 5 مل', mg: 2, ml: 5 },
-          { id: 'dex_4_1', label: 'أمبول 4 ملغ / 1 مل', mg: 4, ml: 1 }
+          { id: 'dex_2_5', label: 'محلول 2 ملغ / 5 مل', mg: 2, ml: 5 },{ id: 'dex_0_05_1', label: '1 مل / 0.05 ملغ (أوراديكسون)', mg: 0.05, ml: 1 }
+          { id: 'dex_4_1', label: 'أمبول 4 ملغ / 1 مل', mg: 4, ml: 1 },
         ],
-        indications: [{ id: 'dex_croup', label: 'الخناق الحنجري (Croup)', doseMgPerKgPerDose: 0.6, dosesPerDay: 1, frequencyText: 'جرعة واحدة', durationText: 'يوم واحد', maxSingleDoseMg: 16, maxDailyDoseMg: 16, formulaText: '0.6 ملغ/كغ جرعة واحدة', sourceText: 'AAP', notes: 'الخيار الأول في الخناق الحنجري.' }],
+        indications: [{ id: 'dex_croup', label: 'الخناق الحنجري (Croup)', doseMgPerKgPerDose: 0.6, dosesPerDay: 1, frequencyText: 'جرعة واحدة', durationText: 'يوم واحد', maxSingleDoseMg: 16, maxDailyDoseMg: 16, formulaText: '0.6 ملغ/كغ جرعة واحدة', sourceText: 'AAP', notes: 'الخيار الأول في الخناق الحنجري.' }, { id: 'dex_local_3d', label: 'بروتوكول محلي (كورس قصير 3 أيام)', doseMgPerKgPerDay: 0.15, dosesPerDay: 3, durationDays: 3 }],
         contraindications: ['عدوى فطرية جهازية غير معالجة'],
         interactions: ['NSAIDs', 'Phenytoin']
       },
@@ -851,38 +851,8 @@
         contraindications: ['حساسية نيستاتين'],
         interactions: ['تداخلات جهازية محدودة جداً']
       },
-      {
-        id: 'hydrocortisone_topical',
-        category: 'other',
-        nameEn: 'Hydrocortisone Topical 1%',
-        nameAr: 'هيدروكورتيزون موضعي 1%',
-        aliases: ['hydrocortisone', 'هيدروكورتيزون', 'إكزيما'],
-        ddiKeys: ['steroid_topical'],
-        formulations: [
-          { id: 'hc_1_cream', label: 'كريم / مرهم 1%', mg: 1, ml: 1, isAdultReference: true }
-        ],
-        indications: [
-          { id: 'hc_eczema', label: 'التهاب الجلد التأتبي / حكة خفيفة', isAdultReference: true, dosesPerDay: 2, frequencyText: 'طبقة رقيقة مرة إلى مرتين يومياً', durationText: 'حتى 7 - 14 يوماً', formulaText: 'استخدام موضعي', sourceText: 'AAD', notes: 'تُتجنب المراهم القوية على الوجه والثنايا دون إشراف.' }
-        ],
-        contraindications: ['عدوى جلدية فطرية أو فيروسية غير معالجة'],
-        interactions: ['كورتيكوستيرويدات موضعية أخرى']
-      },
-      {
-        id: 'epinephrine_anaphylaxis',
-        category: 'other',
-        nameEn: 'Epinephrine (Adrenaline IM)',
-        nameAr: 'إبينفرين / أدرينالين (طوارئ الحساسية المفرطة)',
-        aliases: ['epinephrine', 'adrenaline', 'أدرينالين', 'تحسس شديد'],
-        ddiKeys: ['sympathomimetic'],
-        formulations: [
-          { id: 'epi_1_1', label: 'أمبول 1 ملغ / 1 مل (1:1000) عضلي', mg: 1, ml: 1 }
-        ],
-        indications: [
-          { id: 'epi_ana', label: 'صدمة تحسسية / حساسية مفرطة (IM)', doseMgPerKgPerDose: 0.01, dosesPerDay: 1, frequencyText: 'عضلي في الفخذ الأمامي الوحشي (تُكرر كل 5-15 دقيقة عند اللزوم)', durationText: 'إسعافي', maxSingleDoseMg: 0.5, maxDailyDoseMg: 1.5, formulaText: '0.01 ملغ/كغ (حد أقصى 0.5 ملغ)', sourceText: 'AAAAI / ERC', notes: 'إسعافي فوري مع نقل المريض للمستشفى.' }
-        ],
-        contraindications: ['لا توجد موانع مطلقة في الحساسية المفرطة المهددة للحياة'],
-        interactions: ['Beta-blockers', 'مضادات الاكتئاب ثلاثية الحلقات']
-      },
+     
+     
       {
         id: 'acyclovir_oral',
         category: 'antibiotic',
@@ -901,23 +871,7 @@
         contraindications: ['حساسية أسيكلوفير'],
         interactions: ['Nephrotoxic agents', 'Probenecid']
       },
-      {
-        id: 'permethrin_scabies',
-        category: 'other',
-        nameEn: 'Permethrin 5% Cream',
-        nameAr: 'بيرميثرين 5% (الجرب)',
-        aliases: ['permethrin', 'بيرميثرين', 'جرب'],
-        ddiKeys: ['antiparasitic_topical'],
-        minAgeMonths: 2,
-        formulations: [
-          { id: 'perm_5', label: 'كريم 5% موضعي', mg: 5, ml: 1, isAdultReference: true }
-        ],
-        indications: [
-          { id: 'perm_scabies', label: 'علاج الجرب (من الرأس للقدم في الرضع)', isAdultReference: true, dosesPerDay: 1, frequencyText: 'يُترك 8 - 14 ساعة ثم يُغسل (تُعاد الجرعة بعد 7 أيام)', durationText: 'دورة أسبوعية', formulaText: 'تطبيق موضعي كامل', sourceText: 'CDC', notes: 'علاج المخالطين وتطهير الملابس.' }
-        ],
-        contraindications: ['حساسية بيرميثرين أو الأقحوان'],
-        interactions: ['لا توجد تداخلات دوائية ذات أهمية']
-      },
+     
       {
         id: 'fexofenadine',
         category: 'allergy',
@@ -991,24 +945,7 @@
         contraindications: ['قصور كلوي شديد (CrCl < 30)', 'نقص G6PD في الحمل أو حديثي الولادة'],
         interactions: ['Magnesium trisilicate', 'Probenecid']
       },
-      {
-        id: 'atorvastatin',
-        category: 'other',
-        nameEn: 'Atorvastatin (Lipitor)',
-        nameAr: 'أتورفاستاتين (خافض للكوليسترول)',
-        aliases: ['atorvastatin', 'lipitor', 'أتورفاستاتين', 'ليبيتور'],
-        ddiKeys: ['statin_lipophilic'],
-        formulations: [
-          { id: 'ato_10_tab', label: 'أقراص 10 ملغ', mg: 10, ml: 1, unitName: 'قرص', isAdultReference: true },
-          { id: 'ato_20_tab', label: 'أقراص 20 ملغ', mg: 20, ml: 1, unitName: 'قرص', isAdultReference: true },
-          { id: 'ato_40_tab', label: 'أقراص 40 ملغ', mg: 40, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'ato_lipid', label: 'ارتفاع الكوليسترول والوقاية القلبية', isAdultReference: true, dosesPerDay: 1, frequencyText: '10 - 80 ملغ مرة واحدة يومياً', durationText: 'مستمر', formulaText: 'مرجع بالغين', sourceText: 'ACC/AHA', notes: 'تُراجع إنزيمات الكبد وألم العضلات.' }
-        ],
-        contraindications: ['أمراض كبدية نشطة', 'الحمل والرضاعة'],
-        interactions: ['Clarithromycin', 'Cyclosporine', 'Gemfibrozil']
-      }
+     
     ];
     let currentCategory = 'all';
     let activeDrug = null;
