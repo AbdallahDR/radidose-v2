@@ -1402,6 +1402,12 @@ function copyResultText() {
  
 </div>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "15dcd88340b4418e93c554e0d1295672"}'></script><!-- End Cloudflare Web Analytics -->
-  
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    });
+  }
+</script>  
 </body>
 </html>
