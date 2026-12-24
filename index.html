@@ -1243,6 +1243,8 @@
           else if (ind.stepRule === 'zinc_diarrhea') singleMg = m < 6 ? 10 : 20;
           else if (ind.stepRule === 'nystatin_thrush') singleMg = m < 12 ? 100000 : 150000;
           else if (ind.stepRule === 'azithromycin_cap') singleMg = weight * 10;
+         } else if (typeof ind.fixedMg === 'number') {
+      singleMg = ind.fixedMg; 
         } else if (ind.doseMgPerKgPerDose) {
           singleMg = weight * ind.doseMgPerKgPerDose;
         } else if (ind.doseMgPerKgPerDay) {
