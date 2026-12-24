@@ -552,38 +552,136 @@
         contraindications: ['حساسية للوراتادين أو ديسلوراتادين'],
         interactions: ['مثبطات CYP3A4 / P-gp (مراقبة سريرية)']
       },
-      {
+   {
         id: 'albendazole',
         category: 'anthelmintic',
-        nameEn: 'Albendazole (Zentel)',
-        nameAr: 'ألبيندازول',
-        aliases: ['zentel', 'ألبيندازول'],
-        ddiKeys: ['anthelmintic'],
-        minAgeMonths: 12,
+        nameEn: 'Albendazole',
+        nameAr: 'ألبيندازول (مضاد للديدان)',
+        aliases: ['albendazole', 'zendel', 'ألبيندازول', 'ديدان', 'طفيليات'],
+        ddiKeys: [],
+        minAgeMonths: 24,
         formulations: [
-          { id: 'alb_200_5', label: 'معلق 200 ملغ / 5 مل', mg: 200, ml: 5 },
-          { id: 'alb_400_tab', label: 'أقراص 400 ملغ', mg: 400, ml: 1, unitName: 'قرص' }
+          { id: 'alb_200_5', label: 'شراب 200 ملغ / 5 مل', mg: 200, ml: 5 },
+          { id: 'alb_400_10', label: 'شراب 400 ملغ / 10 مل', mg: 400, ml: 10 },
+          { id: 'alb_400_tab', label: 'أقراص 400 ملغ', mg: 400, ml: 1, unitName: 'قرص', isAdultReference: true }
         ],
-        indications: [{ id: 'alb_pinworm', label: 'الديدان الدبوسية (جرعة وحيدة + إعادة بعد أسبوعين)', stepRule: 'albendazole_standard', dosesPerDay: 1, frequencyText: 'جرعة واحدة', durationText: 'يوم واحد (تُكرر بعد 14 يوماً)', formulaText: '200 ملغ (1-2 سنة) / 400 ملغ (≥2 سنة)', sourceText: 'CDC / WHO', notes: 'يُفضل مع الطعام.' }],
-        contraindications: ['الحمل', 'حساسية البنزيميدازول'],
-        interactions: ['Praziquantel / Dexamethasone']
+        indications: [
+          {
+            id: 'alb_pinworm',
+            label: 'Pinworm / Enterobiasis (الديدان الدبوسية)',
+            doseMgPerKgPerDose: null,
+            fixedMg: 400,
+            dosesPerDay: 1,
+            frequencyText: 'جرعة واحدة (تُكرر بعد أسبوعين)',
+            durationText: 'جرعة واحدة + إعادة بعد 14 يوماً',
+            maxSingleDoseMg: 400,
+            maxDailyDoseMg: 400,
+            formulaText: '400 ملغ جرعة واحدة (1–2 سنة: 200 ملغ حسب البروتوكول)',
+            sourceText: 'WHO / CDC / BNF for Children',
+            notes: 'يُفضّل علاج المخالطين؛ راجع الحد العمري في النشرة المحلية.'
+          },
+          {
+            id: 'alb_asc_hook',
+            label: 'Ascariasis / Hookworm (الإسكارس والشصية)',
+            doseMgPerKgPerDose: null,
+            fixedMg: 400,
+            dosesPerDay: 1,
+            frequencyText: 'جرعة واحدة مرة واحدة',
+            durationText: 'يوم واحد (قد يُمدد حسب البروتوكول)',
+            maxSingleDoseMg: 400,
+            maxDailyDoseMg: 400,
+            formulaText: '400 ملغ جرعة واحدة',
+            sourceText: 'WHO / CDC',
+            notes: 'يُؤخذ مع وجبة دهنية لتحسين الامتصاص؛ راجع الطبيب عند استمرار الأعراض.'
+          },
+          {
+            id: 'alb_trichuris',
+            label: 'Trichuriasis (الدودة السوطية)',
+            doseMgPerKgPerDose: null,
+            fixedMg: 400,
+            dosesPerDay: 1,
+            frequencyText: 'مرة يومياً لمدة 3 أيام',
+            durationText: '3 أيام متتالية',
+            maxSingleDoseMg: 400,
+            maxDailyDoseMg: 400,
+            formulaText: '400 ملغ مرة يومياً لمدة 3 أيام',
+            sourceText: 'WHO / CDC',
+            notes: 'يُؤخذ مع الطعام؛ يُنصح بمراجعة الطبيب في العدوى الشديدة أو المختلطة.'
+          },
+          {
+            id: 'alb_strongyloides',
+            label: 'Strongyloidiasis (الأسطوانيات البرازية)',
+            doseMgPerKgPerDose: null,
+            fixedMg: 400,
+            dosesPerDay: 2,
+            frequencyText: 'مرتين يومياً (كل 12 ساعة) لمدة 7 أيام',
+            durationText: '7 أيام (يُراجع حسب البروتوكول)',
+            maxSingleDoseMg: 400,
+            maxDailyDoseMg: 800,
+            formulaText: '400 ملغ مرتين يومياً لمدة 7 أيام',
+            sourceText: 'CDC / Specialist Guidance',
+            notes: 'تُراجع بدائل العلاج حسب الحالة المناعية وبإشراف مختص.'
+          }
+        ],
+        contraindications: [
+          'الحمل أو احتمال وجود حمل',
+          'فرط الحساسية تجاه بنزيميدازول (Benzimidazoles)'
+        ],
+        interactions: [
+          'قد تتأثر المستويات مع مضادات الصرع المحفزة للإنزيمات أو ديكساميثازون'
+        ]
       },
       {
         id: 'mebendazole',
         category: 'anthelmintic',
-        nameEn: 'Mebendazole (Vermox)',
-        nameAr: 'ميبيندازول',
-        aliases: ['vermox', 'ميبيندازول'],
-        ddiKeys: ['anthelmintic'],
+        nameEn: 'Mebendazole',
+        nameAr: 'ميبيندازول (مضاد للديدان)',
+        aliases: ['mebendazole', 'vermox', 'ميبيندازول', 'فيرموكس', 'ديدان'],
+        ddiKeys: [],
         minAgeMonths: 24,
         formulations: [
-          { id: 'meb_100_5', label: 'معلق 100 ملغ / 5 مل', mg: 100, ml: 5 },
-          { id: 'meb_100_tab', label: 'أقراص 100 ملغ', mg: 100, ml: 1, unitName: 'قرص' }
+          { id: 'meb_100_5', label: 'شراب 100 ملغ / 5 مل', mg: 100, ml: 5 },
+          { id: 'meb_100_tab', label: 'أقراص 100 ملغ', mg: 100, ml: 1, unitName: 'قرص', isAdultReference: true }
         ],
-        indications: [{ id: 'meb_pinworm', label: 'الديدان الدبوسية', stepRule: 'mebendazole_pinworm', dosesPerDay: 1, frequencyText: 'جرعة واحدة (تُكرر بعد 14 يوماً)', durationText: 'يوم واحد', formulaText: '100 ملغ جرعة واحدة', sourceText: 'CDC', notes: 'علاج المخالطين حسب الإرشاد.' }],
-        contraindications: ['دون سنتين', 'الحمل'],
-        interactions: ['Metronidazole (تجنب الجمع المطول)']
-      },
+        indications: [
+          {
+            id: 'meb_pinworm',
+            label: 'Pinworm / Enterobiasis (الديدان الدبوسية)',
+            doseMgPerKgPerDose: null,
+            fixedMg: 100,
+            dosesPerDay: 1,
+            frequencyText: 'جرعة واحدة (تُكرر بعد أسبوعين)',
+            durationText: 'جرعة واحدة + إعادة بعد 14 يوماً',
+            maxSingleDoseMg: 100,
+            maxDailyDoseMg: 100,
+            formulaText: '100 ملغ جرعة واحدة (تُكرر بعد أسبوعين)',
+            sourceText: 'BNF for Children / CDC',
+            notes: 'تُحسب الكمية بالمل حسب التركيز المختار؛ يُفضّل علاج المخالطين.'
+          },
+          {
+            id: 'meb_gi_worms',
+            label: 'Ascariasis / Hookworm / Trichuriasis (الإسكارس والشصية والسوطية)',
+            doseMgPerKgPerDose: null,
+            fixedMg: 100,
+            dosesPerDay: 2,
+            frequencyText: 'مرتين يومياً (كل 12 ساعة) لمدة 3 أيام',
+            durationText: '3 أيام متتالية',
+            maxSingleDoseMg: 100,
+            maxDailyDoseMg: 200,
+            formulaText: '100 ملغ مرتين يومياً لمدة 3 أيام',
+            sourceText: 'WHO / BNF for Children / CDC',
+            notes: 'لا يُشترط تكرار الكورس روتينياً بعد أسبوع؛ يُعاد التقييم بعد 2–3 أسابيع عند اللزوم.'
+          }
+        ],
+        contraindications: [
+          'الحمل (خاصة الثلث الأول)',
+          'فرط الحساسية تجاه ميبيندازول'
+        ],
+        interactions: [
+          'قد يقلل الكاربامازيبين أو الفينيتوين من تركيزه البلازمي',
+          'الاستخدام المتزامن مع جرعات عالية من ميترونيدازول يتطلب حذراً'
+        ]
+      }, 
       {
         id: 'pulmicort_budesonide',
         category: 'other',
