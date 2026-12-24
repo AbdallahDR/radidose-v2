@@ -1,11 +1,11 @@
-const CACHE_NAME = 'radidose-v2.3';
+const CACHE_NAME = 'radidose-v2.4';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json?v=2.0',
-  './icon.svg',
-  './icon-192.png',
-  './icon-512.png'
+  './icon.svg'
+ 
+ 
 ];
 
 self.addEventListener('install', (event) => {
