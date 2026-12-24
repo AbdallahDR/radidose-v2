@@ -705,6 +705,48 @@
         contraindications: ['إطالة QT الخلقية'],
         interactions: ['أدوية إطالة QT']
       },
+     
+ 
+      {
+        id: 'hyoscine_butylbromide',
+        category: 'gi',
+        nameEn: 'Hyoscine Butylbromide (Buscopan)',
+        nameAr: 'هيوسين بيوتيل بروميد — باسكوبان (مضاد للتقلصات)',
+        aliases: ['hyoscine', 'buscopan', 'scopolamine', 'باسكوبان', 'هيوسين', 'تقلصات'],
+        ddiKeys: ['anticholinergic'],
+        minAgeMonths: 72,
+        formulations: [
+          { id: 'bus_5_5', label: 'شراب 5 ملغ / 5 مل', mg: 5, ml: 5 },
+          { id: 'bus_10_tab', label: 'أقراص 10 ملغ', mg: 10, ml: 1, unitName: 'قرص', isAdultReference: true }
+        ],
+        indications: [
+          {
+            id: 'bus_gi_spasm',
+            label: 'GI Colic / Spasm (تقلصات ومغص معوي)',
+            doseMgPerKgPerDose: 0.5,
+            dosesPerDay: 3,
+            frequencyText: 'كل 8 ساعات (حتى 3 - 5 مرات حسب البروتوكول)',
+            durationText: '1 - 3 أيام (عند اللزوم)',
+            maxSingleDoseMg: 20,
+            maxDailyDoseMg: 60,
+            formulaText: 'حتى 0.5 ملغ/كغ/جرعة (يُراجع حسب العمر والبروتوكول)',
+            sourceText: 'BNF for Children / SmPC',
+            notes: 'يُفضّل التحقق من العمر المعتمد محلياً قبل الصرف؛ قد يسبب جفاف الفم أو إمساكاً.'
+          }
+        ],
+        contraindications: [
+          'الوهن العضلي الوبيل (Myasthenia gravis)',
+          'تضخم القولون السام أو الانسداد المعوي الميكانيكي',
+          'الجلوكوما ضيقة الزاوية غير المعالجة'
+        ],
+        interactions: [
+          'مضادات الكولين الأخرى ومضادات الهيستامين التقليدية',
+          'مضادات الاكتئاب ثلاثية الحلقات (TCAs)',
+          'قد يقلل تأثير الميتوكلوبراميد على حركة المعدة'
+        ]
+      },
+   
+     
       {
         id: 'domperidone',
         category: 'gi',
