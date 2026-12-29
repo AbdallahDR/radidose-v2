@@ -74,6 +74,32 @@
       body { background: #fff !important; }
     }
   </style>
+<style>
+body{background:#f1f5f9}
+.apphead{background:linear-gradient(120deg,#1a1b4b,#0f766e 60%,#0284c7);color:#fff;position:sticky;top:0;z-index:30}
+.logo{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;font-weight:800}
+.hicon{width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center}
+main>section{border-radius:18px!important;box-shadow:0 1px 4px rgba(15,23,42,.08)!important;border:1px solid #e2e8f0!important}
+main>section:first-of-type{padding:14px}
+main>section:first-of-type>*+*{margin-top:12px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chips .cat-btn{flex:none;white-space:nowrap}
+.cat-btn.active-pill{background:#0f766e!important;color:#fff!important;box-shadow:none!important}
+label{font-size:12px!important;color:#475569!important}
+main input,main select{height:46px;padding-top:0!important;padding-bottom:0!important;border-radius:12px!important;min-width:0;background-color:#fff;text-overflow:ellipsis}
+main input:focus,main select:focus{outline:2px solid #0f766e;outline-offset:-1px}
+#age-unit{flex:none;padding-left:4px;padding-right:4px}
+.quick{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.quick button{height:34px}
+.actions{display:flex;gap:8px}
+.actions button{height:50px;justify-content:center;border-radius:14px!important}
+#calculate-btn{flex:1;background:#0f766e!important;box-shadow:none!important}
+.dosebox{background:linear-gradient(135deg,#0f766e,#0284c7);color:#fff;border-radius:16px;padding:16px;text-align:center}
+.dosebox>div:nth-child(2){justify-content:center}
+#res-drug-title{font-size:15px}
+#result-section{scroll-margin-top:76px}
+</style>
 </head>
 <body class="min-h-screen flex flex-col justify-between">
 
@@ -84,110 +110,90 @@
   </div>
 
   <!-- Header -->
-  <header class="bg-gradient-to-l from-indigo-900 via-blue-700 to-cyan-600 text-white shadow-lg sticky top-0 z-30">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+  <header class="apphead no-print">
+    <div class="max-w-xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-11 h-11 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center">
-          <i data-lucide="stethoscope" class="w-6 h-6 text-cyan-200"></i>
-        </div>
-        <div>
-          <h1 class="text-xl sm:text-2xl font-extrabold">RadiDose — Abdallah radi </h1>
-        </div>
+        <div class="logo">RD</div>
+        <div><h1 class="text-lg font-extrabold leading-tight">RadiDose</h1><p class="text-[11px] text-white/80">Abdallah radi • حاسبة الجرعات</p></div>
       </div>
-  <div class="flex flex-wrap items-center justify-start sm:justify-end gap-1.5 no-print">
-        <button type="button" onclick="downloadOfflineCopy()" class="bg-white/15 hover:bg-white/25 text-white text-xs sm:text-sm font-bold px-3.5 py-2 rounded-2xl border border-white/30 flex items-center gap-1.5 cursor-pointer">
-          <i data-lucide="download" class="w-4 h-4 text-cyan-200"></i>
-          <span>تنزيل نسخة أوفلاين</span>
-        </button>  <a
-        href="https://t.me/Abdallah_radi"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="للتواصل"
-    class="shrink-0 whitespace-nowrap inline-flex items-center gap-1.5 rounded-full bg-[#229ED9] px-2 py-1 sm:px-3 sm:py-1.5 text-[11px] sm:text-xs font-bold text-white"
-      >
-        <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M9.993 15.674 9.58 21.48c.593 0 .85-.255 1.16-.56l2.785-2.66 5.772 4.227c1.059.59 1.81.28 2.094-.978l3.795-17.78c.385-1.79-.654-2.49-1.825-2.054L1.946 9.93c-1.73.673-1.704 1.637-.294 2.072l5.7 1.78L20.59 5.45c.623-.412 1.19-.184.724.228z" />
-        </svg>
-        <span>للتواصل</span>
-      </a> 
-        
-      </div>
+      <div class="flex gap-2"><a href="https://t.me/Abdallah_radi" target="_blank" rel="noopener noreferrer" aria-label="تيليجرام" class="hicon"><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.993 15.674 9.58 21.48c.593 0 .85-.255 1.16-.56l2.785-2.66 5.772 4.227c1.059.59 1.81.28 2.094-.978l3.795-17.78c.385-1.79-.654-2.49-1.825-2.054L1.946 9.93c-1.73.673-1.704 1.637-.294 2.072l5.7 1.78L20.59 5.45c.623-.412 1.19-.184.724.228z" /></svg></a><a href="https://www.facebook.com/Topradyrady" target="_blank" rel="noopener noreferrer" aria-label="فيسبوك" class="hicon"><svg class="h-5 w-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z" /></svg></a></div>
     </div>
   </header>
 
-  <main class="max-w-5xl w-full mx-auto px-4 py-6 space-y-6 flex-1">
+  <main class="max-w-xl w-full mx-auto px-3 py-3 space-y-3 flex-1">
     <!-- Input Card -->
     <section class="bg-white/95 rounded-3xl shadow-lg border border-white p-5 sm:p-6 space-y-5 no-print">
       <div class="flex flex-col gap-3 border-b border-slate-100 pb-4">
         <div class="flex items-center justify-between">
           <h2 class="text-lg font-extrabold text-slate-800 flex items-center gap-2">
             <i data-lucide="calculator" class="w-5 h-5 text-blue-600"></i>
-            <span>بيانات المريض والدواء</span>
+            <span>الدواء</span>
           </h2>
           <span id="drug-count-badge" class="text-xs font-bold bg-blue-50 text-blue-700 px-3 py-1 rounded-xl"></span>
         </div>
 
-        <div class="flex flex-wrap gap-2" id="category-filters">
+        <div class="chips" id="category-filters">
           <button type="button" data-cat="all" class="cat-btn active-pill px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer">الكل</button>
-          <button type="button" data-cat="analgesic" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">مسكنات وخافض حرارة</button>
+          <button type="button" data-cat="analgesic" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">المسكنات</button>
           <button type="button" data-cat="antibiotic" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">مضادات حيوية</button>
           <button type="button" data-cat="allergy" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">الحساسية</button>
           <button type="button" data-cat="anthelmintic" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">الديدان</button>
-          <button type="button" data-cat="other" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">تنفسية وكورتيزون</button>
+          <button type="button" data-cat="other" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">التنفسية</button>
           <button type="button" data-cat="gi" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">الجهاز الهضمي</button>
           <button type="button" data-cat="vitamins" class="cat-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 cursor-pointer">الفيتامينات</button>
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="md:col-span-2 space-y-1.5">
-          <label for="drug-search" class="block text-sm font-bold text-slate-700">1. البحث والاختيار (الاسم العلمي، التجاري، Pulmicort، Esomeprazole، Flagyl)</label>
-          <input type="text" id="drug-search" placeholder="مثال: Pulmicort، Esomeprazole، Nexium، Flagyl، Desloratadine، Aerius..." class="w-full px-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm mb-2" />
+      <div class="grid grid-cols-2 gap-3">
+        <div class="col-span-2 space-y-1.5">
+          <label for="drug-search" class="block text-sm font-bold text-slate-700">ابحث بالاسم العلمي أو التجاري</label>
+          <input type="text" id="drug-search" placeholder="🔍 مثال: Panadol أو Flagyl" class="w-full px-4 py-2.5 bg-slate-50 border border-slate-300 rounded-xl text-sm mb-2" />
           <select id="drug-select" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-sm font-semibold"></select>
         </div>
 
-        <div class="space-y-1.5">
-          <label for="formulation-select" class="block text-sm font-bold text-slate-700">2. التركيز / الشكل الصيدلاني</label>
+        <div class="col-span-2 space-y-1.5">
+          <label for="formulation-select" class="block text-sm font-bold text-slate-700">التركيز / الشكل</label>
           <select id="formulation-select" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-sm font-semibold"></select>
         </div>
 
-        <div class="space-y-1.5">
-          <label for="indication-select" class="block text-sm font-bold text-slate-700">3. نوع المرض وشدته (Disease Type & Severity)</label>
+        <div class="col-span-2 space-y-1.5">
+          <label for="indication-select" class="block text-sm font-bold text-slate-700">الحالة وشدتها</label>
           <select id="indication-select" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-sm font-semibold"></select>
         </div>
 
         <div class="space-y-1.5">
-          <label for="weight-input" class="block text-sm font-bold text-slate-700">4. الوزن (kg) <span class="text-xs text-slate-500 font-normal">(اختياري للأطفال إذا أُدخل العمر)</span></label>
-          <input type="number" id="weight-input" step="0.1" min="1" max="200" placeholder="مثال: 12.5" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-base font-bold" />
-          <div class="flex flex-wrap gap-1.5 pt-1">
-            <button type="button" onclick="setQuickWeight(5)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">5 كغ</button>
-            <button type="button" onclick="setQuickWeight(10)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">10 كغ</button>
-            <button type="button" onclick="setQuickWeight(15)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">15 كغ</button>
-            <button type="button" onclick="setQuickWeight(20)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">20 كغ</button>
-            <button type="button" onclick="setQuickWeight(25)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">25 كغ</button>
-          </div>
+          <label for="weight-input" class="block text-sm font-bold text-slate-700">الوزن (كغ)</label>
+          <input type="number" id="weight-input" step="0.1" min="1" max="200" placeholder="12.5" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-base font-bold" />
+          
         </div>
 
         <div class="space-y-1.5">
-          <label for="age-input" class="block text-sm font-bold text-slate-700">5. العمر (لتقدير الوزن والتنبيهات العمرية)</label>
+          <label for="age-input" class="block text-sm font-bold text-slate-700">العمر</label>
           <div class="flex gap-2">
-            <input type="number" id="age-input" step="1" min="0" max="1200" placeholder="مثال: 24" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-base font-bold" />
+            <input type="number" id="age-input" step="1" min="0" max="1200" placeholder="24" class="w-full px-4 py-3 bg-white border border-slate-300 rounded-xl text-base font-bold" />
             <select id="age-unit" class="px-3 py-3 bg-slate-50 border border-slate-300 rounded-xl text-sm font-bold">
               <option value="months">شهر</option>
               <option value="years">سنة</option>
             </select>
           </div>
         </div>
+      <div class="quick col-span-2">
+            <button type="button" onclick="setQuickWeight(5)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">5 كغ</button>
+            <button type="button" onclick="setQuickWeight(10)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">10 كغ</button>
+            <button type="button" onclick="setQuickWeight(15)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">15 كغ</button>
+            <button type="button" onclick="setQuickWeight(20)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">20 كغ</button>
+            <button type="button" onclick="setQuickWeight(25)" class="px-2.5 py-1 text-xs font-bold bg-blue-50 text-blue-700 rounded-lg cursor-pointer">25 كغ</button>
+          </div>
       </div>
 
-      <div class="flex flex-wrap gap-3 pt-2">
+      <div class="actions">
         <button type="button" id="calculate-btn" class="btn-primary-glow text-white font-extrabold py-3 px-7 rounded-2xl flex items-center gap-2 cursor-pointer">
           <i data-lucide="sparkles" class="w-5 h-5 text-cyan-200"></i>
-          <span>احسب الجرعة الآن</span>
+          <span>احسب الجرعة</span>
         </button>
         <button type="button" id="reset-btn" class="btn-soft text-slate-700 font-bold py-3 px-5 rounded-2xl flex items-center gap-2 cursor-pointer">
           <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
-          <span>مسح الحقول</span>
+          <span>مسح</span>
         </button>
       </div>
     </section>
@@ -206,11 +212,11 @@
 
       <div id="res-alerts" class="hidden px-5 pt-4 space-y-2"></div>
 
-      <div class="p-5 grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <div class="bg-gradient-to-br from-blue-600 to-cyan-600 text-white rounded-2xl p-4">
+      <div class="p-4 grid grid-cols-2 gap-3">
+        <div class="dosebox col-span-2">
           <div class="text-xs text-blue-100 font-bold">الجرعة المرجعية / الحجم</div>
           <div class="my-2 flex items-baseline gap-1">
-            <span id="res-dose-ml" class="text-3xl font-extrabold">0.0</span>
+            <span id="res-dose-ml" class="text-5xl font-extrabold">0.0</span>
             <span id="res-dose-unit" class="text-sm font-bold">مل</span>
           </div>
           <div id="res-dose-mg" class="text-xs text-blue-100 border-t border-white/20 pt-2"></div>
@@ -218,14 +224,14 @@
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
           <div class="text-xs text-slate-500 font-bold">التكرار اليومي</div>
-          <div id="res-frequency" class="my-2 text-lg font-extrabold text-slate-800"></div>
+          <div id="res-frequency" class="my-1 text-sm font-extrabold text-slate-800"></div>
           <div id="res-daily-total" class="text-xs text-slate-500 border-t border-slate-200 pt-2"></div>
         </div>
 
         <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
           <div class="text-xs text-slate-500 font-bold">المدة والاستطباب</div>
-          <div id="res-duration" class="my-2 text-lg font-extrabold text-slate-800"></div>
-          <div id="res-indication-tag" class="text-xs text-blue-700 font-bold border-t border-slate-200 pt-2 truncate"></div>
+          <div id="res-duration" class="my-1 text-sm font-extrabold text-slate-800"></div>
+          <div id="res-indication-tag" class="text-xs text-blue-700 font-bold border-t border-slate-200 pt-2" dir="auto"></div>
         </div>
       </div>
 
@@ -252,9 +258,9 @@
           <span><strong>المرجع:</strong> <span id="res-source"></span></span>
         </div>
 
-        <div class="flex flex-wrap gap-2 pt-1 no-print">
-          <button type="button" onclick="copyResultText()" class="bg-slate-900 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer">نسخ الملخص الكامل</button>
-          <button type="button" onclick="shareWhatsApp()" class="btn-whatsapp-glow text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer">مشاركة واتساب</button>
+        <div class="grid grid-cols-3 gap-2 pt-1 no-print">
+          <button type="button" onclick="copyResultText()" class="bg-slate-900 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer">نسخ</button>
+          <button type="button" onclick="shareWhatsApp()" class="btn-whatsapp-glow text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer">واتساب</button>
           <button type="button" onclick="window.print()" class="btn-soft text-slate-700 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl cursor-pointer">طباعة</button>
         </div>
       </div>
@@ -270,843 +276,58 @@
     </section>
   </main>
 
-  <footer class="bg-slate-900 text-slate-300 mt-10 py-5 px-4 text-xs">
+  <footer class="text-slate-500 py-4 px-4 text-[11px]">
     <div class="max-w-5xl mx-auto text-center">
       RadiDose — أداة مساعدة للمراجعة السريرية وتأكيد الجرعات بإشراف الطبيب.
     </div>
   </footer>
 
   <script>
-    const MEDICATIONS = [
-      {
-        id: 'paracetamol',
-        category: 'analgesic',
-        nameEn: 'Paracetamol (Acetaminophen)',
-        nameAr: 'باراسيتامول (خافض حرارة ومسكن)',
-        aliases: ['panadol', 'adol', 'باراسيتامول', 'بنادول'],
-        ddiKeys: ['paracetamol'],
-        formulations: [
-          { id: 'para_120_5', label: 'شراب 120 ملغ / 5 مل', mg: 120, ml: 5 },
-          { id: 'para_250_5', label: 'شراب 250 ملغ / 5 مل', mg: 250, ml: 5 },
-          { id: 'para_100_1', label: 'نقط 100 ملغ / 1 مل', mg: 100, ml: 1, isDrops: true }
-        ],
-        indications: [
-          { id: 'para_fever_mild', label: 'Mild Fever / Minor Pain (حرارة خفيفة / ألم بسيط)', doseMgPerKgPerDose: 12, dosesPerDay: 4, frequencyText: 'كل 6 ساعات (حتى 4 مرات يومياً)', durationText: '1 - 3 أيام', maxSingleDoseMg: 1000, maxDailyDoseMg: 4000, formulaText: '10 - 15 ملغ/كغ/جرعة', sourceText: 'Medscape / Harriet Lane', notes: 'ابدأ بالحد الأدنى الفعال وتجنب جمع مستحضرات الباراسيتامول.' },
-          { id: 'para_fever_mod', label: 'Moderate-to-High Fever / Moderate Pain (حرارة متوسطة إلى مرتفعة)', doseMgPerKgPerDose: 15, dosesPerDay: 4, frequencyText: 'كل 6 ساعات (حتى 4 مرات يومياً)', durationText: '3 - 5 أيام', maxSingleDoseMg: 1000, maxDailyDoseMg: 4000, formulaText: '15 ملغ/كغ/جرعة', sourceText: 'Medscape / Harriet Lane', notes: 'تأكد من عدم تجاوز الجرعة اليومية القصوى.' }
-        ],
-        contraindications: ['قصور كبدي حاد أو حساسية للمادة'],
-        interactions: ['جرعات عالية من الكحول / أدوية سمية الكبد']
-      },
-      {
-        id: 'ibuprofen',
-        category: 'analgesic',
-        nameEn: 'Ibuprofen (Brufen /',
-        nameAr: 'إيبوبروفين (خافض حرارة ومضاد التهاب)',
-        aliases: ['brufen', 'advil', 'بروفين', 'إيبوبروفين'],
-        ddiKeys: ['nsaid'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'ibu_100_5', label: 'شراب 100 ملغ / 5 مل', mg: 100, ml: 5 },
-          { id: 'ibu_200_5', label: 'شراب فورت 200 ملغ / 5 مل', mg: 200, ml: 5 }
-        ],
-        indications: [
-          { id: 'ibu_mild', label: 'Mild Pain / Inflammation (ألم أو التهاب خفيف)', doseMgPerKgPerDose: 7.5, dosesPerDay: 3, frequencyText: 'كل 8 ساعات بعد الطعام', durationText: '2 - 3 أيام', maxSingleDoseMg: 400, maxDailyDoseMg: 1200, formulaText: '5 - 10 ملغ/كغ/جرعة', sourceText: 'Medscape / Harriet Lane', notes: 'يُعطى بعد الطعام وتجنب في الجفاف الشديد.' },
-          { id: 'ibu_mod_sev', label: 'Moderate-to-Severe Fever / Inflammation (حرارة مرتفعة / التهاب شديد)', doseMgPerKgPerDose: 10, dosesPerDay: 3, frequencyText: 'كل 8 ساعات بعد الطعام', durationText: '3 - 5 أيام', maxSingleDoseMg: 600, maxDailyDoseMg: 2400, formulaText: '10 ملغ/كغ/جرعة', sourceText: 'Medscape / Harriet Lane', notes: 'راقب الإماهة والوظيفة الكلوية.' }
-        ],
-        contraindications: ['دون 6 أشهر', 'قرحة هضمية أو قصور كلوي شديد'],
-        interactions: ['NSAIDs أخرى', 'مضادات التخثر', 'ACEi / ARBs']
-      },
-      {
-        id: 'diclofenac',
-        category: 'analgesic',
-        nameEn: 'Diclofenac (Voltaren / Cataflam /',
-        nameAr: 'ديكلوفيناك (تحاميل / مسكن)',
-        aliases: ['voltaren', 'cataflam', 'فولتارين', 'كاتافلام'],
-        ddiKeys: ['nsaid'],
-        minAgeMonths: 12,
-        formulations: [
-          { id: 'dic_12_5', label: 'تحاميل 12.5 ملغ', mg: 12.5, ml: 1, unitName: 'تحميلة' },
-          { id: 'dic_25', label: 'تحاميل 25 ملغ', mg: 25, ml: 1, unitName: 'تحميلة' }
-        ],
-        indications: [
-          { id: 'dic_pain', label: 'Acute Pain / Inflammation — Severe (ألم حاد / التهاب ≥ سنة)', doseMgPerKgPerDay: 1.5, dosesPerDay: 2, frequencyText: 'كل 8 - 12 ساعة', durationText: '1 - 3 أيام', maxSingleDoseMg: 50, maxDailyDoseMg: 150, formulaText: '0.5 - 2 ملغ/كغ/يوم', sourceText: 'BNF for Children', notes: 'تجنب في الجفاف أو الربو المحفز بالـ NSAIDs.' }
-        ],
-        contraindications: ['قرحة نشطة', 'قصور كلوي أو قلبي شديد', 'الحمل'],
-        interactions: ['NSAIDs', 'مضادات التخثر', 'Lithium']
-      },
-      {
-        id: 'amoxicillin',
-        category: 'antibiotic',
-        nameEn: 'Amoxicillin',
-        nameAr: 'أموكسيسيلين',
-        aliases: ['amoxil', 'أموكسيسيلين'],
-        ddiKeys: ['penicillin'],
-        formulations: [
-          { id: 'amox_125_5', label: 'معلق 125 ملغ / 5 مل', mg: 125, ml: 5 },
-          { id: 'amox_250_5', label: 'معلق 250 ملغ / 5 مل', mg: 250, ml: 5 },
-          { id: 'amox_400_5', label: 'معلق 400 ملغ / 5 مل', mg: 400, ml: 5 }
-        ],
-        indications: [
-          { id: 'amox_std', label: 'Mild-to-Moderate Pharyngitis / Tonsillitis (التهاب بلعوم أو لوزتين)', doseMgPerKgPerDay: 45, dosesPerDay: 2, frequencyText: 'كل 12 ساعة', durationText: '7 - 10 أيام', maxSingleDoseMg: 1000, maxDailyDoseMg: 3000, formulaText: '45 ملغ/كغ/يوم مقسمة كل 12 ساعة', sourceText: 'AAP / Medscape', notes: 'أكمل كورس المضاد الحيوي.' },
-          { id: 'amox_high', label: 'Severe AOM / Sinusitis (التهاب أذن وسطى حاد أو جيوب)', doseMgPerKgPerDay: 85, dosesPerDay: 2, frequencyText: 'كل 12 ساعة', durationText: '10 أيام', maxSingleDoseMg: 1500, maxDailyDoseMg: 4000, formulaText: '80 - 90 ملغ/كغ/يوم مقسمة كل 12 ساعة', sourceText: 'AAP Guidelines', notes: 'يُفضل التركيز العالي لتقليل الحجم.' }
-        ],
-        contraindications: ['حساسية البنسلين الشديدة'],
-        interactions: ['Methotrexate', 'Allopurinol']
-      },
-      {
-        id: 'amox_clav',
-        category: 'antibiotic',
-        nameEn: 'Amoxicillin / Clavulanate (Augmentin /',
-        nameAr: 'أموكسيسيلين + كلافولانيك',
-        aliases: ['augmentin', 'أوجمنتين', 'اموكسيكلاف'],
-        ddiKeys: ['penicillin'],
-        formulations: [
-          { id: 'ac_156', label: 'معلق 156.25/5 مل (125 أموكسي)', mg: 125, ml: 5 },
-          { id: 'ac_312', label: 'معلق 312.5/5 مل (250 أموكسي)', mg: 250, ml: 5 },
-          { id: 'ac_457', label: 'معلق 457/5 مل (400 أموكسي)', mg: 400, ml: 5 }
-        ],
-        indications: [
-          { id: 'ac_std', label: 'Moderate Respiratory / Skin Infection (عدوى تنفسية أو جلدية متوسطة)', doseMgPerKgPerDay: 40, dosesPerDay: 2, frequencyText: 'كل 12 ساعة مع الطعام', durationText: '7 - 10 أيام', maxSingleDoseMg: 875, maxDailyDoseMg: 1750, formulaText: '40 ملغ/كغ/يوم (أموكسيسيلين)', sourceText: 'Medscape', notes: 'يُعطى مع بداية الوجبة.' },
-          { id: 'ac_high', label: 'Severe AOM / Pneumonia (التهاب أذن وسطى أو رئوي شديد)', doseMgPerKgPerDay: 90, dosesPerDay: 2, frequencyText: 'كل 12 ساعة مع الطعام', durationText: '10 أيام', maxSingleDoseMg: 2000, maxDailyDoseMg: 4000, formulaText: '90 ملغ/كغ/يوم (أموكسيسيلين)', sourceText: 'AAP / IDSA', notes: 'راجع نسبة الكلافولانيك لتجنب الإسهال.' }
-        ],
-        contraindications: ['حساسية البنسلين', 'يرقان ركودي سابق بالكلافولانيك'],
-        interactions: ['Warfarin', 'Methotrexate']
-      },
-      {
-        id: 'azithromycin',
-        category: 'antibiotic',
-        nameEn: 'Azithromycin (Zithromax)',
-        nameAr: 'أزيثروميسين',
-        aliases: ['zithromax', 'أزيثروميسين'],
-        ddiKeys: ['macrolide', 'qt_prolonging'],
-        formulations: [{ id: 'azi_200_5', label: 'معلق 200 ملغ / 5 مل', mg: 200, ml: 5 }],
-        indications: [
-          { id: 'azi_mild_3d', label: 'Mild-to-Moderate Infection — 3-Day Regimen (عدوى خفيفة إلى متوسطة)', doseMgPerKgPerDose: 10, dosesPerDay: 1, frequencyText: 'مرة واحدة يومياً', durationText: '3 أيام', maxSingleDoseMg: 500, maxDailyDoseMg: 500, formulaText: '10 ملغ/كغ/يوم', sourceText: 'Medscape', notes: 'انتبه لإطالة QT.' },
-          { id: 'azi_cap_5d', label: 'Severe / Community-Acquired Pneumonia — 5-Day Regimen (التهاب رئوي شديد)', stepRule: 'azithromycin_cap', dosesPerDay: 1, frequencyText: 'اليوم 1: 10 ملغ/كغ • الأيام 2-5: 5 ملغ/كغ', durationText: '5 أيام', maxSingleDoseMg: 500, maxDailyDoseMg: 500, formulaText: '10 ملغ/كغ يوم 1 ثم 5 ملغ/كغ', sourceText: 'AAP / IDSA', notes: 'يُراجع حسب شدة الحالة والمزرعة.' }
-        ],
-        contraindications: ['حساسية الماكروليدات', 'إطالة QT'],
-        interactions: ['أدوية إطالة QT', 'Warfarin']
-      },
-      {
-        id: 'clarithromycin',
-        category: 'antibiotic',
-        nameEn: 'Clarithromycin (Klacid /',
-        nameAr: 'كلاريثروميسين',
-        aliases: ['klacid', 'كلاريثروميسين'],
-        ddiKeys: ['clarithromycin', 'macrolide', 'qt_prolonging'],
-        formulations: [
-          { id: 'clar_125_5', label: 'معلق 125 ملغ / 5 مل', mg: 125, ml: 5 },
-          { id: 'clar_250_5', label: 'معلق 250 ملغ / 5 مل', mg: 250, ml: 5 }
-        ],
-        indications: [
-          { id: 'clar_std', label: 'Moderate Respiratory / Skin Infection (التهابات تنفسية أو جلدية)', doseMgPerKgPerDay: 15, dosesPerDay: 2, frequencyText: 'كل 12 ساعة', durationText: '7 - 10 أيام', maxSingleDoseMg: 500, maxDailyDoseMg: 1000, formulaText: '15 ملغ/كغ/يوم مقسمة كل 12 ساعة', sourceText: 'Medscape', notes: 'تداخلات قوية مع الستاتينات والوارفارين.' }
-        ],
-        contraindications: ['حساسية الماكروليدات', 'إطالة QT'],
-        interactions: ['Simvastatin / Atorvastatin', 'Warfarin', 'Colchicine']
-      },
-      {
-        id: 'cefuroxime',
-        category: 'antibiotic',
-        nameEn: 'Cefuroxime Axetil (Zinnat /',
-        nameAr: 'سيفوروكسيم',
-        aliases: ['zinnat', 'سيفوروكسيم', 'زينات'],
-        ddiKeys: ['cephalosporin'],
-        formulations: [
-          { id: 'cfx_125_5', label: 'معلق 125 ملغ / 5 مل', mg: 125, ml: 5 },
-          { id: 'cfx_250_5', label: 'معلق 250 ملغ / 5 مل', mg: 250, ml: 5 }
-        ],
-        indications: [
-          { id: 'cfx_pharyngitis', label: 'Mild-to-Moderate Pharyngitis / Tonsillitis (خفيف إلى متوسط)', doseMgPerKgPerDay: 20, dosesPerDay: 2, frequencyText: 'كل 12 ساعة بعد الطعام', durationText: '7 - 10 أيام', maxSingleDoseMg: 250, maxDailyDoseMg: 500, formulaText: '20 ملغ/كغ/يوم', sourceText: 'Medscape', notes: 'يُعطى بعد الطعام.' },
-          { id: 'cfx_otitis', label: 'Severe AOM / Sinusitis (شديد: أذن وسطى / جيوب)', doseMgPerKgPerDay: 30, dosesPerDay: 2, frequencyText: 'كل 12 ساعة بعد الطعام', durationText: '10 أيام', maxSingleDoseMg: 500, maxDailyDoseMg: 1000, formulaText: '30 ملغ/كغ/يوم', sourceText: 'AAP', notes: 'يُرج جيداً.' }
-        ],
-        contraindications: ['حساسية السيفالوسبورينات'],
-        interactions: ['مضادات الحموضة / PPIs']
-      },
-      {
-        id: 'cephalexin',
-        category: 'antibiotic',
-        nameEn: 'Cephalexin (Keflex /',
-        nameAr: 'سيفاليكسين',
-        aliases: ['keflex', 'سيفاليكسين'],
-        ddiKeys: ['cephalosporin'],
-        formulations: [
-          { id: 'ceph_125_5', label: 'معلق 125 ملغ / 5 مل', mg: 125, ml: 5 },
-          { id: 'ceph_250_5', label: 'معلق 250 ملغ / 5 مل', mg: 250, ml: 5 }
-        ],
-        indications: [
-          { id: 'ceph_skin', label: 'Mild-to-Moderate Skin / UTI (التهابات الجلد أو المسالك)', doseMgPerKgPerDay: 35, dosesPerDay: 3, frequencyText: 'كل 8 ساعات', durationText: '7 أيام', maxSingleDoseMg: 1000, maxDailyDoseMg: 4000, formulaText: '25 - 50 ملغ/كغ/يوم', sourceText: 'Harriet Lane', notes: 'يُحفظ في الثلاجة بعد الحل.' }
-        ],
-        contraindications: ['حساسية السيفالوسبورينات'],
-        interactions: ['Metformin']
-      },
-      {
-        id: 'ceftriaxone',
-        category: 'antibiotic',
-        nameEn: 'Ceftriaxone (IM/IV)',
-        nameAr: 'سيفترياكسون',
-        aliases: ['rocephin', 'سيفترياكسون'],
-        ddiKeys: ['cephalosporin'],
-        formulations: [
-          { id: 'ctx_250', label: 'فيال 250 ملغ', mg: 250, ml: 1, unitName: 'فيال' },
-          { id: 'ctx_500', label: 'فيال 500 ملغ', mg: 500, ml: 1, unitName: 'فيال' },
-          { id: 'ctx_1000', label: 'فيال 1000 ملغ', mg: 1000, ml: 1, unitName: 'فيال' }
-        ],
-        indications: [
-          { id: 'ctx_std', label: 'Moderate-to-Severe Infection (عدوى متوسطة إلى شديدة)', doseMgPerKgPerDay: 50, dosesPerDay: 1, frequencyText: 'مرة يومياً (أو كل 12 ساعة)', durationText: '3 - 7 أيام', maxSingleDoseMg: 2000, maxDailyDoseMg: 4000, formulaText: '50 - 75 ملغ/كغ/يوم', sourceText: 'Medscape', notes: 'لا يُخلط مع الكالسيوم الوريدي.' }
-        ],
-        contraindications: ['فرط بيليروبين الدم في حديثي الولادة'],
-        interactions: ['محاليل الكالسيوم الوريدية']
-      },
-      {
-        id: 'cotrimoxazole',
-        category: 'antibiotic',
-        nameEn: 'Co-trimoxazole (Septrin)',
-        nameAr: 'كوتريموكسازول / سيبترين',
-        aliases: ['septrin', 'bactrim', 'سيبترين'],
-        ddiKeys: ['sulfonamide'],
-        minAgeMonths: 2,
-        formulations: [{ id: 'tmp_40_5', label: 'معلق 40 ملغ TMP / 5 مل', mg: 40, ml: 5 }],
-        indications: [
-          { id: 'tmp_uti', label: 'Uncomplicated UTI (التهابات المسالك البولية)', doseMgPerKgPerDay: 8, dosesPerDay: 2, frequencyText: 'كل 12 ساعة', durationText: '3 - 7 أيام', maxSingleDoseMg: 160, maxDailyDoseMg: 320, formulaText: '8 ملغ/كغ/يوم (TMP)', sourceText: 'AAP', notes: 'إماهة جيدة.' }
-        ],
-        contraindications: ['أقل من شهرين', 'نقص G6PD'],
-        interactions: ['Warfarin', 'Methotrexate']
-      },
-      {
-        id: 'erythromycin',
-        category: 'antibiotic',
-        nameEn: 'Erythromycin',
-        nameAr: 'إريثروميسين',
-        aliases: ['إريثروميسين'],
-        ddiKeys: ['macrolide', 'qt_prolonging'],
-        formulations: [{ id: 'ery_200_5', label: 'معلق 200 ملغ / 5 مل', mg: 200, ml: 5 }],
-        indications: [
-          { id: 'ery_std', label: 'Mild-to-Moderate Respiratory / Skin (التهابات تنفسية أو جلدية)', doseMgPerKgPerDay: 40, dosesPerDay: 3, frequencyText: 'كل 6 - 8 ساعات', durationText: '7 - 10 أيام', maxSingleDoseMg: 500, maxDailyDoseMg: 2000, formulaText: '40 ملغ/كغ/يوم', sourceText: 'Medscape', notes: 'راجع إطالة QT.' }
-        ],
-        contraindications: ['حساسية الماكروليدات', 'إطالة QT'],
-        interactions: ['Simvastatin', 'Warfarin']
-      },
-      {
-        id: 'metronidazole',
-        category: 'antibiotic',
-        nameEn: 'Metronidazole (Flagyl /',
-        nameAr: 'ميترونيدازول — فلاجيل',
-        aliases: ['flagyl', 'فلاجيل', 'ميترونيدازول'],
-        ddiKeys: ['metronidazole'],
-        formulations: [
-          { id: 'metro_125_5', label: 'معلق 125 ملغ / 5 مل (Flagyl)', mg: 125, ml: 5 },
-          { id: 'metro_200_5', label: 'معلق 200 ملغ / 5 مل (Flagyl)', mg: 200, ml: 5 },
-          { id: 'metro_250_tab', label: 'أقراص 250 ملغ', mg: 250, ml: 1, unitName: 'قرص' },
-          { id: 'metro_500_tab', label: 'أقراص 500 ملغ', mg: 500, ml: 1, unitName: 'قرص' }
-        ],
-        indications: [
-          { id: 'metro_anaerobic', label: 'Anaerobic / Dental Infection (عدوى بكتيرية لاهوائية / أسنان)', doseMgPerKgPerDay: 30, dosesPerDay: 3, frequencyText: 'كل 8 ساعات', durationText: '7 - 10 أيام', maxSingleDoseMg: 500, maxDailyDoseMg: 1500, formulaText: '30 ملغ/كغ/يوم مقسمة كل 8 ساعات', sourceText: 'Medscape', notes: 'يُمنع الكحول تماماً.' },
-          { id: 'metro_giardia', label: 'داء الجيارديا (Giardiasis)', doseMgPerKgPerDay: 15, dosesPerDay: 3, frequencyText: 'كل 8 ساعات', durationText: '5 - 7 أيام', maxSingleDoseMg: 250, maxDailyDoseMg: 750, formulaText: '15 ملغ/كغ/يوم مقسمة كل 8 ساعات', sourceText: 'CDC', notes: 'يُعطى مع أو بعد الطعام.' },
-          { id: 'metro_amoeba', label: 'داء الأميبا المعوي (Amoebiasis)', doseMgPerKgPerDay: 35, dosesPerDay: 3, frequencyText: 'كل 8 ساعات', durationText: '7 - 10 أيام', maxSingleDoseMg: 750, maxDailyDoseMg: 2250, formulaText: '35 - 50 ملغ/كغ/يوم', sourceText: 'WHO', notes: 'يُتبع بعلاج قاتل للأكياس حسب البروتوكول.' }
-        ],
-        contraindications: ['حساسية النيتروإيميدازول', 'الثلث الأول من الحمل (تُراجع الضرورة)'],
-        interactions: ['Warfarin', 'Lithium', 'Phenytoin']
-      },
-      {
-        id: 'cetirizine',
-        category: 'allergy',
-        nameEn: 'Cetirizine (Zyrtec)',
-        nameAr: 'سيتيريزين',
-        aliases: ['zyrtec', 'سيتيريزين'],
-        ddiKeys: ['antihistamine'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'cet_5_5', label: 'شراب 5 ملغ / 5 مل', mg: 5, ml: 5 },
-          { id: 'cet_10_1', label: 'نقط 10 ملغ / 1 مل', mg: 10, ml: 1, isDrops: true }
-        ],
-        indications: [{ id: 'cet_allergy', label: 'حساسية الأنف والشرى', stepRule: 'cetirizine', dosesPerDay: 1, frequencyText: 'مرة يومياً مساءً', durationText: 'حسب الأعراض', formulaText: 'حسب العمر والوزن', sourceText: 'FDA / Medscape', notes: 'قد يسبب نعاساً خفيفاً.' }],
-        contraindications: ['حساسية للمادة'],
-        interactions: ['مثبطات الجهاز العصبي المركزي']
-      },
-      {
-        id: 'loratadine',
-        category: 'allergy',
-        nameEn: 'Loratadine (Clarityne)',
-        nameAr: 'لوراتادين',
-        aliases: ['clarityne', 'لوراتادين'],
-        ddiKeys: ['antihistamine'],
-        minAgeMonths: 24,
-        formulations: [{ id: 'lor_5_5', label: 'شراب 5 ملغ / 5 مل', mg: 5, ml: 5 }],
-        indications: [{ id: 'lor_allergy', label: 'حساسية الأنف والجلد', stepRule: 'loratadine', dosesPerDay: 1, frequencyText: 'مرة يومياً', durationText: 'حسب الأعراض', formulaText: '5 ملغ (<6 سنوات) / 10 ملغ (≥6 سنوات)', sourceText: 'Medscape', notes: 'لا يسبب النعاس غالباً.' }],
-        contraindications: ['دون سنتين'],
-        interactions: ['مثبطات CYP3A4']
-      },
-      {
-        id: 'montelukast',
-        category: 'allergy',
-        nameEn: 'Montelukast (Singulair)',
-        nameAr: 'مونتيلوكاست',
-        aliases: ['singulair', 'مونتيلوكاست'],
-        ddiKeys: ['leukotriene'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'mont_4', label: 'مضغ/حبيبات 4 ملغ', mg: 4, ml: 1, unitName: 'جرعة' },
-          { id: 'mont_5', label: 'مضغ 5 ملغ', mg: 5, ml: 1, unitName: 'قرص' }
-        ],
-        indications: [{ id: 'mont_allergy', label: 'حساسية / وقاية من الربو', stepRule: 'montelukast', dosesPerDay: 1, frequencyText: 'مرة يومياً مساءً', durationText: 'حسب الخطة العلاجية', formulaText: 'حسب العمر', sourceText: 'GINA', notes: 'يُعطى مساءً.' }],
-        contraindications: ['حساسية للمادة'],
-        interactions: ['Phenobarbital / Rifampicin']
-      },
-      {
-        id: 'desloratadine',
-        category: 'allergy',
-        nameEn: 'Desloratadine (Aerius / Desloratadine)',
-        nameAr: 'ديسلوراتادين (مضاد هستامين للحساسية)',
-        aliases: ['desloratadine', 'desloratedine', 'aerius', 'ديسلوراتادين', 'ايروس'],
-        ddiKeys: ['antihistamine'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'des_2_5_5', label: 'شراب 2.5 ملغ / 5 مل', mg: 2.5, ml: 5 },
-          { id: 'des_5_tab', label: 'أقراص 5 ملغ', mg: 5, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'des_mild_allergy', label: 'Mild Allergic Rhinitis / Urticaria (حساسية أنف أو شرى خفيفة)', stepRule: 'desloratadine_mild', dosesPerDay: 1, frequencyText: 'مرة واحدة يومياً مع أو بدون طعام', durationText: 'حسب الأعراض', formulaText: '6-11m: 1mg • 1-5y: 1.25mg • 6-11y: 2.5mg • ≥12y: 5mg', sourceText: 'FDA / Medscape', notes: 'لا يسبب النعاس غالباً؛ تُراجع الجرعة في القصور الكلوي أو الكبدي.' },
-          { id: 'des_mod_sev_allergy', label: 'Moderate-to-Severe Allergic Rhinitis / Urticaria (حساسية أنف أو شرى متوسطة إلى شديدة)', stepRule: 'desloratadine_mod', dosesPerDay: 1, frequencyText: 'مرة واحدة يومياً مع أو بدون طعام', durationText: 'حتى تحسن الأعراض', formulaText: '6-11m: 1mg • 1-5y: 1.25mg • 6-11y: 2.5mg • ≥12y: 5mg', sourceText: 'FDA / Medscape', notes: 'يمكن دمجه مؤقتاً مع بخاخ أنفي ستيرويدي حسب التقييم.' }
-        ],
-        contraindications: ['حساسية للوراتادين أو ديسلوراتادين'],
-        interactions: ['مثبطات CYP3A4 / P-gp (مراقبة سريرية)']
-      },
-   {
-        id: 'albendazole',
-        category: 'anthelmintic',
-        nameEn: 'Albendazole',
-        nameAr: 'ألبيندازول (مضاد للديدان)',
-        aliases: ['albendazole', 'zendel', 'ألبيندازول', 'ديدان', 'طفيليات'],
-        ddiKeys: [],
-        minAgeMonths: 24,
-        formulations: [
-          { id: 'alb_200_5', label: 'شراب 200 ملغ / 5 مل', mg: 200, ml: 5 },
-          { id: 'alb_400_10', label: 'شراب 400 ملغ / 10 مل', mg: 400, ml: 10 },
-          { id: 'alb_400_tab', label: 'أقراص 400 ملغ', mg: 400, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          {
-            id: 'alb_pinworm',
-            label: 'Pinworm / Enterobiasis (الديدان الدبوسية)',
-            doseMgPerKgPerDose: null,
-            fixedMg: 400,
-            dosesPerDay: 1,
-            frequencyText: 'جرعة واحدة (تُكرر بعد أسبوعين)',
-            durationText: 'جرعة واحدة + إعادة بعد 14 يوماً',
-            maxSingleDoseMg: 400,
-            maxDailyDoseMg: 400,
-            formulaText: '400 ملغ جرعة واحدة (1–2 سنة: 200 ملغ حسب البروتوكول)',
-            sourceText: 'WHO / CDC / BNF for Children',
-            notes: 'يُفضّل علاج المخالطين؛ راجع الحد العمري في النشرة المحلية.'
-          },
-          {
-            id: 'alb_asc_hook',
-            label: 'Ascariasis / Hookworm (الإسكارس والشصية)',
-            doseMgPerKgPerDose: null,
-            fixedMg: 400,
-            dosesPerDay: 1,
-            frequencyText: 'جرعة واحدة مرة واحدة',
-            durationText: 'يوم واحد (قد يُمدد حسب البروتوكول)',
-            maxSingleDoseMg: 400,
-            maxDailyDoseMg: 400,
-            formulaText: '400 ملغ جرعة واحدة',
-            sourceText: 'WHO / CDC',
-            notes: 'يُؤخذ مع وجبة دهنية لتحسين الامتصاص؛ راجع الطبيب عند استمرار الأعراض.'
-          },
-          {
-            id: 'alb_trichuris',
-            label: 'Trichuriasis (الدودة السوطية)',
-            doseMgPerKgPerDose: null,
-            fixedMg: 400,
-            dosesPerDay: 1,
-            frequencyText: 'مرة يومياً لمدة 3 أيام',
-            durationText: '3 أيام متتالية',
-            maxSingleDoseMg: 400,
-            maxDailyDoseMg: 400,
-            formulaText: '400 ملغ مرة يومياً لمدة 3 أيام',
-            sourceText: 'WHO / CDC',
-            notes: 'يُؤخذ مع الطعام؛ يُنصح بمراجعة الطبيب في العدوى الشديدة أو المختلطة.'
-          },
-          {
-            id: 'alb_strongyloides',
-            label: 'Strongyloidiasis (الأسطوانيات البرازية)',
-            doseMgPerKgPerDose: null,
-            fixedMg: 400,
-            dosesPerDay: 2,
-            frequencyText: 'مرتين يومياً (كل 12 ساعة) لمدة 7 أيام',
-            durationText: '7 أيام (يُراجع حسب البروتوكول)',
-            maxSingleDoseMg: 400,
-            maxDailyDoseMg: 800,
-            formulaText: '400 ملغ مرتين يومياً لمدة 7 أيام',
-            sourceText: 'CDC / Specialist Guidance',
-            notes: 'تُراجع بدائل العلاج حسب الحالة المناعية وبإشراف مختص.'
-          }
-        ],
-        contraindications: [
-          'الحمل أو احتمال وجود حمل',
-          'فرط الحساسية تجاه بنزيميدازول (Benzimidazoles)'
-        ],
-        interactions: [
-          'قد تتأثر المستويات مع مضادات الصرع المحفزة للإنزيمات أو ديكساميثازون'
-        ]
-      },
-      {
-        id: 'mebendazole',
-        category: 'anthelmintic',
-        nameEn: 'Mebendazole',
-        nameAr: 'ميبيندازول (مضاد للديدان)',
-        aliases: ['mebendazole', 'vermox', 'ميبيندازول', 'فيرموكس', 'ديدان'],
-        ddiKeys: [],
-        minAgeMonths: 24,
-        formulations: [
-          { id: 'meb_100_5', label: 'شراب 100 ملغ / 5 مل', mg: 100, ml: 5 },
-          { id: 'meb_100_tab', label: 'أقراص 100 ملغ', mg: 100, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          {
-            id: 'meb_pinworm',
-            label: 'Pinworm / Enterobiasis (الديدان الدبوسية)',
-            doseMgPerKgPerDose: null,
-            fixedMg: 100,
-            dosesPerDay: 1,
-            frequencyText: 'جرعة واحدة (تُكرر بعد أسبوعين)',
-            durationText: 'جرعة واحدة + إعادة بعد 14 يوماً',
-            maxSingleDoseMg: 100,
-            maxDailyDoseMg: 100,
-            formulaText: '100 ملغ جرعة واحدة (تُكرر بعد أسبوعين)',
-            sourceText: 'BNF for Children / CDC',
-            notes: 'تُحسب الكمية بالمل حسب التركيز المختار؛ يُفضّل علاج المخالطين.'
-          },
-          {
-            id: 'meb_gi_worms',
-            label: 'Ascariasis / Hookworm / Trichuriasis (الإسكارس والشصية والسوطية)',
-            doseMgPerKgPerDose: null,
-            fixedMg: 100,
-            dosesPerDay: 2,
-            frequencyText: 'مرتين يومياً (كل 12 ساعة) لمدة 3 أيام',
-            durationText: '3 أيام متتالية',
-            maxSingleDoseMg: 100,
-            maxDailyDoseMg: 200,
-            formulaText: '100 ملغ مرتين يومياً لمدة 3 أيام',
-            sourceText: 'WHO / BNF for Children / CDC',
-            notes: 'لا يُشترط تكرار الكورس روتينياً بعد أسبوع؛ يُعاد التقييم بعد 2–3 أسابيع عند اللزوم.'
-          }
-        ],
-        contraindications: [
-          'الحمل (خاصة الثلث الأول)',
-          'فرط الحساسية تجاه ميبيندازول'
-        ],
-        interactions: [
-          'قد يقلل الكاربامازيبين أو الفينيتوين من تركيزه البلازمي',
-          'الاستخدام المتزامن مع جرعات عالية من ميترونيدازول يتطلب حذراً'
-        ]
-      }, 
-      {
-        id: 'pulmicort_budesonide',
-        category: 'other',
-        nameEn: 'Pulmicort (Budesonide Inhalation)',
-        nameAr: 'بالميكورت (بوديزونيد — بخاخ / تبخير)',
-        aliases: ['budesonide', 'budenesinoide', 'pulmicort', 'بالميكورت', 'بوديزونيد'],
-        ddiKeys: ['steroid_inhaled'],
-        formulations: [
-          { id: 'pulm_resp_025', label: 'أمبولات تبخير 0.25 ملغ / 2 مل (Respules)', mg: 0.25, ml: 2, isAdultReference: true },
-          { id: 'pulm_resp_05', label: 'أمبولات تبخير 0.5 ملغ / 2 مل (Respules)', mg: 0.5, ml: 2, isAdultReference: true },
-          { id: 'pulm_flex_90', label: 'بخاخ بودرة جافة 90 ميكروغرام/بخة (Flexhaler)', mg: 0.09, ml: 1, isAdultReference: true },
-          { id: 'pulm_flex_180', label: 'بخاخ بودرة جافة 180 ميكروغرام/بخة (Flexhaler)', mg: 0.18, ml: 1, isAdultReference: true }
-        ],
-        indications: [
-          { id: 'pulm_asthma_ctrl', label: 'الوقاية والتحكم في الربو (ليس لنوبة حادة)', isAdultReference: true, dosesPerDay: 2, frequencyText: 'Respules: 0.25-1 ملغ/يوم • Flexhaler: 180-360 mcg مرتين يومياً', durationText: 'مستمر حسب الخطة', formulaText: 'مرجع استنشاقي', sourceText: 'GINA', notes: 'يُشطف الفم بالماء ويُبصق بعد الاستخدام، ويُغسل الوجه بعد التبخير.' },
-          { id: 'pulm_croup', label: 'الخناق الحنجري للأطفال (حسب البروتوكول)', isAdultReference: true, dosesPerDay: 1, frequencyText: 'تبخير بإشراف الطبيب', durationText: 'حسب التقييم', formulaText: 'مرجع استنشاقي', sourceText: 'AAP', notes: 'متابعة التنفس.' }
-        ],
-        contraindications: ['حساسية لبوديزونيد أو بروتين الحليب', 'علاج نوبة ربو حادة كدواء وحيد'],
-        interactions: ['Ketoconazole ومثبطات CYP3A4 القوية', 'كورتيكوستيرويدات أخرى']
-      },
-      {
-        id: 'prednisolone',
-        category: 'other',
-        nameEn: 'Prednisolone',
-        nameAr: 'بريدنيزولون',
-        aliases: ['بريدنيزولون'],
-        ddiKeys: ['steroid'],
-        formulations: [
-          { id: 'pred_5_5', label: 'شراب 5 ملغ / 5 مل', mg: 5, ml: 5 },
-          { id: 'pred_15_5', label: 'شراب 15 ملغ / 5 مل', mg: 15, ml: 5 }
-        ],
-        indications: [
-          { id: 'pred_mild', label: 'Mild-to-Moderate Wheezing / Bronchospasm (أزيز خفيف إلى متوسط)', doseMgPerKgPerDay: 1, dosesPerDay: 1, frequencyText: 'مرة صباحاً مع الطعام', durationText: '3 أيام', maxSingleDoseMg: 40, maxDailyDoseMg: 40, formulaText: '1 ملغ/كغ/يوم', sourceText: 'GINA', notes: 'يُعطى مع الطعام.' },
-          { id: 'pred_sev', label: 'Moderate-to-Severe Asthma Exacerbation (نوبة ربو متوسطة إلى شديدة)', doseMgPerKgPerDay: 2, dosesPerDay: 1, frequencyText: 'مرة صباحاً مع الطعام (أو مقسمة)', durationText: '3 - 5 أيام', maxSingleDoseMg: 60, maxDailyDoseMg: 60, formulaText: '1 - 2 ملغ/كغ/يوم (حد أقصى 60 ملغ)', sourceText: 'GINA', notes: 'تقييم الأكسجة والاستجابة الفورية.' }
-        ],
-        contraindications: ['عدوى فطرية جهازية غير معالجة'],
-        interactions: ['NSAIDs', 'لقاحات حية']
-      },
-      {
-        id: 'dexamethasone',
-        category: 'other',
-        nameEn: 'Dexamethasone',
-        nameAr: 'ديكساميثازون',
-       aliases: ['ديكساميثازون', 'أوراديكسون', 'oradexon'],
-        ddiKeys: ['steroid'],
-        formulations: [
-       { id: 'dex_0_5_5', label: 'شراب 0.5 ملغ / 5 مل', mg: 0.5, ml: 5 },
-  { id: 'dex_2_5', label: 'محلول 2 ملغ / 5 مل', mg: 2, ml: 5 },
-  { id: 'dex_4_1', label: 'أمبول 4 ملغ / 1 مل', mg: 4, ml: 1 },
-  { id: 'dex_005_1', label: 'تركيز 0.05 ملغ / 1 مل', mg: 0.05, ml: 1 },
-        ],
-        indications: [{ id: 'dex_croup', label: 'الخناق الحنجري (Croup)', doseMgPerKgPerDose: 0.6, dosesPerDay: 1, frequencyText: 'جرعة واحدة', durationText: 'يوم واحد', maxSingleDoseMg: 16, maxDailyDoseMg: 16, formulaText: '0.6 ملغ/كغ جرعة واحدة', sourceText: 'AAP', notes: 'الخيار الأول في الخناق الحنجري.' }, { id: 'dex_local_3d', label: 'بروتوكول محلي (كورس قصير 3 أيام)', doseMgPerKgPerDay: 0.15, dosesPerDay: 3, durationDays: 3 }],
-        contraindications: ['عدوى فطرية جهازية غير معالجة'],
-        interactions: ['NSAIDs', 'Phenytoin']
-      },
-      {
-        id: 'salbutamol',
-        category: 'other',
-        nameEn: 'Salbutamol (Ventolin /',
-        nameAr: 'سالبوتامول',
-        aliases: ['ventolin', 'فنتولين', 'سالبوتامول'],
-        ddiKeys: ['beta_agonist'],
-        formulations: [
-          { id: 'sal_2_5', label: 'شراب 2 ملغ / 5 مل', mg: 2, ml: 5 },
-          { id: 'sal_5_1', label: 'محلول تبخير 5 ملغ / 1 مل', mg: 5, ml: 1 }
-        ],
-        indications: [
-          { id: 'sal_mild', label: 'Mild Bronchospasm — Nebulization (تشنج قصبي خفيف)', doseMgPerKgPerDose: 0.1, dosesPerDay: 3, frequencyText: 'كل 6 ساعات عند اللزوم', durationText: 'حسب التقييم', maxSingleDoseMg: 2.5, maxDailyDoseMg: 10, formulaText: '0.1 - 0.15 ملغ/كغ/جلسة', sourceText: 'GINA', notes: 'راقب النبض والرعشة.' },
-          { id: 'sal_sev', label: 'Moderate-to-Severe Asthma Exacerbation (نوبة ربو متوسطة إلى شديدة) (تبخير متكرر)', doseMgPerKgPerDose: 0.15, dosesPerDay: 4, frequencyText: 'كل 4 ساعات (أو حسب الطوارئ)', durationText: 'إسعافي / متابعة', maxSingleDoseMg: 5, maxDailyDoseMg: 20, formulaText: '0.15 ملغ/كغ/جلسة', sourceText: 'GINA', notes: 'يُدمج مع الكورتيزون الجهازي في النوبات الشديدة.' }
-        ],
-        contraindications: ['حساسية للمادة'],
-        interactions: ['Beta-blockers']
-      },
-      {
-        id: 'esomeprazole_nexium',
-        category: 'gi',
-        nameEn: 'Esomeprazole (Nexium /',
-        nameAr: 'إيزوميبرازول — نيكسيوم (مثبط مضخة البروتون)',
-        aliases: ['esinoprazole', 'esomeprazole', 'nexium', 'إيزوميبرازول', 'نيكسيوم'],
-        ddiKeys: ['ppi_cyp2c19'],
-        formulations: [
-          { id: 'eso_20', label: 'كبسولة / قرص 20 ملغ', mg: 20, ml: 1, unitName: 'قرص', isAdultReference: true },
-          { id: 'eso_40', label: 'كبسولة / قرص 40 ملغ', mg: 40, ml: 1, unitName: 'قرص', isAdultReference: true },
-          { id: 'eso_iv_40', label: 'فيال وريدي 40 ملغ', mg: 40, ml: 1, unitName: 'فيال', isAdultReference: true },
-          { id: 'eso_10_pkt', label: 'أكياس معلق أطفال 10 ملغ', mg: 10, ml: 1, unitName: 'كيس', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'eso_gerd', label: 'ارتجاع المريء (GERD) وحموضة المعدة', isAdultReference: true, dosesPerDay: 1, frequencyText: '20 - 40 ملغ مرة صباحاً قبل الإفطار', durationText: '4 - 8 أسابيع', formulaText: 'مرجع بالغين / أطفال ≥1 سنة (10 ملغ)', sourceText: 'ACG / Medscape', notes: 'لا يُسحق أو يُمضغ.' },
-          { id: 'eso_hpylori', label: 'استئصال جرثومة المعدة (H. pylori)', isAdultReference: true, dosesPerDay: 2, frequencyText: '40 ملغ مرتين يومياً ضمن العلاج الثلاثي/الرباعي', durationText: '10 - 14 يوماً', formulaText: 'بروتوكول استئصال', sourceText: 'ACG', notes: 'يُدمج مع مضادات حيوية.' }
-        ],
-        contraindications: ['حساسية إيزوميبرازول أو بنزيميدازولات', 'مع Rilpivirine'],
-        interactions: ['Clopidogrel (يُضعف فعاليته)', 'Methotrexate بجرعات عالية', 'Warfarin / Digoxin']
-      },
-      {
-        id: 'omeprazole',
-        category: 'gi',
-        nameEn: 'Omeprazole (Losec /',
-        nameAr: 'أوميبرازول',
-        aliases: ['losec', 'أوميبرازول'],
-        ddiKeys: ['ppi'],
-        formulations: [
-          { id: 'ome_10', label: 'كبسولة 10 ملغ', mg: 10, ml: 1, unitName: 'كبسولة' },
-          { id: 'ome_20', label: 'كبسولة 20 ملغ', mg: 20, ml: 1, unitName: 'كبسولة' }
-        ],
-        indications: [{ id: 'ome_gerd', label: 'ارتجاع مريئي / التهاب معدة', doseMgPerKgPerDay: 1, dosesPerDay: 1, frequencyText: 'مرة صباحاً قبل الإفطار', durationText: '2 - 4 أسابيع', maxSingleDoseMg: 40, maxDailyDoseMg: 40, formulaText: '0.7 - 1.5 ملغ/كغ/يوم', sourceText: 'Medscape', notes: 'لا تُسحق الحبيبات.' }],
-        contraindications: ['مع Rilpivirine'],
-        interactions: ['Clopidogrel']
-      },
-      {
-        id: 'ondansetron',
-        category: 'gi',
-        nameEn: 'Ondansetron (Zofran)',
-        nameAr: 'أوندانسيترون',
-        aliases: ['zofran', 'أوندانسيترون'],
-        ddiKeys: ['qt_prolonging'],
-        minAgeMonths: 6,
-        formulations: [{ id: 'ond_4_5', label: 'شراب 4 ملغ / 5 مل', mg: 4, ml: 5 }],
-        indications: [{ id: 'ond_emesis', label: 'القيء الحاد', doseMgPerKgPerDose: 0.15, dosesPerDay: 3, frequencyText: 'كل 8 ساعات عند اللزوم', durationText: '1 - 2 يوم', maxSingleDoseMg: 8, maxDailyDoseMg: 16, formulaText: '0.15 ملغ/كغ/جرعة', sourceText: 'AAP', notes: 'لا يغني عن ORS.' }],
-        contraindications: ['إطالة QT الخلقية'],
-        interactions: ['أدوية إطالة QT']
-      },
-     
- 
-      {
-        id: 'hyoscine_butylbromide',
-        category: 'gi',
-        nameEn: 'Hyoscine Butylbromide (Buscopan)',
-        nameAr: 'هيوسين بيوتيل بروميد — باسكوبان (مضاد للتقلصات)',
-        aliases: ['hyoscine', 'buscopan', 'scopolamine', 'باسكوبان', 'هيوسين', 'تقلصات'],
-        ddiKeys: ['anticholinergic'],
-        minAgeMonths: 72,
-        formulations: [
-          { id: 'bus_5_5', label: 'شراب 5 ملغ / 5 مل', mg: 5, ml: 5 },
-          { id: 'bus_10_tab', label: 'أقراص 10 ملغ', mg: 10, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          {
-            id: 'bus_gi_spasm',
-            label: 'GI Colic / Spasm (تقلصات ومغص معوي)',
-            doseMgPerKgPerDose: 0.5,
-            dosesPerDay: 3,
-            frequencyText: 'كل 8 ساعات (حتى 3 - 5 مرات حسب البروتوكول)',
-            durationText: '1 - 3 أيام (عند اللزوم)',
-            maxSingleDoseMg: 20,
-            maxDailyDoseMg: 60,
-            formulaText: 'حتى 0.5 ملغ/كغ/جرعة (يُراجع حسب العمر والبروتوكول)',
-            sourceText: 'BNF for Children / SmPC',
-            notes: 'يُفضّل التحقق من العمر المعتمد محلياً قبل الصرف؛ قد يسبب جفاف الفم أو إمساكاً.'
-          }
-        ],
-        contraindications: [
-          'الوهن العضلي الوبيل (Myasthenia gravis)',
-          'تضخم القولون السام أو الانسداد المعوي الميكانيكي',
-          'الجلوكوما ضيقة الزاوية غير المعالجة'
-        ],
-        interactions: [
-          'مضادات الكولين الأخرى ومضادات الهيستامين التقليدية',
-          'مضادات الاكتئاب ثلاثية الحلقات (TCAs)',
-          'قد يقلل تأثير الميتوكلوبراميد على حركة المعدة'
-        ]
-      },
-   
-     
-      {
-        id: 'domperidone',
-        category: 'gi',
-        nameEn: 'Domperidone (Motilium /',
-        nameAr: 'دومبيريدون',
-        aliases: ['motilium', 'موتيليوم', 'دومبيريدون'],
-        ddiKeys: ['qt_prolonging'],
-        formulations: [{ id: 'dom_5_5', label: 'معلق 5 ملغ / 5 مل', mg: 5, ml: 5 }],
-        indications: [{ id: 'dom_nausea', label: 'غثيان / قيء قصير المدى', doseMgPerKgPerDose: 0.25, dosesPerDay: 3, frequencyText: 'قبل الأكل بـ 15 - 30 دقيقة', durationText: 'حتى 7 أيام', maxSingleDoseMg: 10, maxDailyDoseMg: 30, formulaText: '0.25 ملغ/كغ/جرعة', sourceText: 'EMA', notes: 'تُراجع قيود العمر والـ ECG.' }],
-        contraindications: ['إطالة QT', 'قصور كبدي متوسط/شديد'],
-        interactions: ['أدوية إطالة QT']
-      },
-      {
-        id: 'vit_d3',
-        category: 'vitamins',
-        nameEn: 'Vitamin D3',
-        nameAr: 'فيتامين د3',
-        aliases: ['vitamin d', 'vit d', 'فيتامين د'],
-        ddiKeys: ['vit_d'],
-        formulations: [{ id: 'vd_2800_1', label: 'نقط 2800 IU / 1 مل', mg: 2800, ml: 1, isDrops: true, unitName: 'IU' }],
-        indications: [{ id: 'vd_proph', label: 'وقاية يومية قياسية', stepRule: 'vit_d_proph', dosesPerDay: 1, frequencyText: 'مرة يومياً', durationText: 'مستمر حسب الإرشاد', formulaText: '400 IU/يوم للوقاية', sourceText: 'AAP', notes: 'الجرعات العلاجية تُحدد بالتحليل.' }],
-        contraindications: ['فرط كالسيوم الدم'],
-        interactions: ['Thiazides', 'Digoxin']
-      },
-      {
-        id: 'iron_elem',
-        category: 'vitamins',
-        nameEn: 'Elemental Iron',
-        nameAr: 'الحديد العنصري',
-        aliases: ['iron', 'حديد'],
-        ddiKeys: ['iron'],
-        formulations: [{ id: 'fe_50_5', label: 'شراب 50 ملغ / 5 مل', mg: 50, ml: 5 }],
-        indications: [{ id: 'fe_def', label: 'علاج نقص الحديد', doseMgPerKgPerDay: 4, dosesPerDay: 2, frequencyText: 'مرة أو مرتين يومياً', durationText: '3 أشهر', maxSingleDoseMg: 100, maxDailyDoseMg: 200, formulaText: '3 - 6 ملغ/كغ/يوم', sourceText: 'AAP', notes: 'يُفصل عن الحليب والكالسيوم.' }],
-        contraindications: ['ترسب الأصبغة الدموية'],
-        interactions: ['Levothyroxine', 'Quinolones', 'Calcium']
-      },
-      {
-        id: 'zinc',
-        category: 'vitamins',
-        nameEn: 'Zinc',
-        nameAr: 'الزنك',
-        aliases: ['zinc', 'زنك'],
-        ddiKeys: ['zinc', 'polyvalent_blocker'],
-        formulations: [{ id: 'zn_20_5', label: 'شراب 20 ملغ / 5 مل', mg: 20, ml: 5 }],
-        indications: [{ id: 'zn_diarrhea', label: 'إسهال الأطفال الحاد', stepRule: 'zinc_diarrhea', dosesPerDay: 1, frequencyText: 'مرة يومياً', durationText: '10 - 14 يوماً', formulaText: '<6 أشهر: 10 ملغ • ≥6 أشهر: 20 ملغ', sourceText: 'WHO', notes: 'مع ORS.' }],
-        contraindications: ['حساسية الزنك'],
-        interactions: ['Quinolones', 'Iron']
-      },
-      {
-        id: 'folic_acid',
-        category: 'vitamins',
-        nameEn: 'Folic Acid — Adult Reference',
-        nameAr: 'حمض الفوليك (مرجع بالغين)',
-        aliases: ['folic', 'فوليك'],
-        ddiKeys: ['folate'],
-        formulations: [{ id: 'fol_5', label: 'أقراص 5 ملغ', mg: 5, ml: 1, unitName: 'قرص' }],
-        indications: [{ id: 'fol_def', label: 'مرجع بالغين', isAdultReference: true, dosesPerDay: 1, frequencyText: 'مرة يومياً (أو حسب التحليل)', durationText: 'حسب الطبيب', formulaText: 'مرجع بالغين', sourceText: 'NIH', notes: 'استبعد نقص B12.' }],
-        contraindications: ['فقر دم خبيث غير مشخّص'],
-        interactions: ['Methotrexate']
-      },
-      {
-        id: 'vit_b12',
-        category: 'vitamins',
-        nameEn: 'Vitamin B12 — Adult Reference',
-        nameAr: 'فيتامين ب12 (مرجع بالغين)',
-        aliases: ['b12', 'ب12'],
-        ddiKeys: ['b12'],
-        formulations: [{ id: 'b12_1000', label: 'أقراص 1000 ميكروغرام', mg: 1, ml: 1, unitName: 'قرص' }],
-        indications: [{ id: 'b12_def', label: 'مرجع بالغين', isAdultReference: true, dosesPerDay: 1, frequencyText: '1000 ميكروغرام يومياً أو حسب البروتوكول', durationText: 'حسب المتابعة', formulaText: 'مرجع بالغين', sourceText: 'NIH', notes: 'مراجعة مخبرية.' }],
-        contraindications: ['حساسية الكوبالامين'],
-        interactions: ['Metformin (طويل الأمد)']
-      },
-      {
-        id: 'vit_b_complex',
-        category: 'vitamins',
-        nameEn: 'Vitamin B Complex — Adult Reference',
-        nameAr: 'مجموعة فيتامين ب المركب (مرجع بالغين)',
-        aliases: ['b complex', 'فيتامين ب'],
-        ddiKeys: ['b_complex'],
-        formulations: [{ id: 'bcomp_tab', label: 'أقراص / شراب حسب التركيز', mg: 1, ml: 1, unitName: 'جرعة' }],
-        indications: [{ id: 'bcomp_sup', label: 'دعم غذائي / عصبي', isAdultReference: true, dosesPerDay: 1, frequencyText: 'مرة يومياً', durationText: 'حسب الإرشاد', formulaText: 'مرجع بالغين', sourceText: 'NIH', notes: 'تجنب الجرعات العالية المزمنة من B6.' }],
-        contraindications: ['فرط الحساسية لأي من مكونات المجموعة'],
-        interactions: ['Levodopa', 'Phenytoin']
-      },
-      {
-        id: 'vit_c',
-        category: 'vitamins',
-        nameEn: 'Vitamin C — Adult Reference',
-        nameAr: 'فيتامين ج (مرجع بالغين)',
-        aliases: ['vitamin c', 'فيتامين ج'],
-        ddiKeys: ['vit_c'],
-        formulations: [{ id: 'vitc_500', label: 'أقراص 500 ملغ', mg: 500, ml: 1, unitName: 'قرص' }],
-        indications: [{ id: 'vitc_sup', label: 'مكمل مؤقت', isAdultReference: true, dosesPerDay: 1, frequencyText: 'مرة يومياً (حد أقصى 2000 ملغ/يوم)', durationText: 'حسب الحاجة', formulaText: 'مرجع بالغين', sourceText: 'NIH', notes: 'انتبه لحصوات الأوكسالات.' }],
-        contraindications: ['حصوات أكسالات الكالسيوم بجرعات عالية'],
-        interactions: ['الألمنيوم']
-      },
-      {
-        id: 'cefixime',
-        category: 'antibiotic',
-        nameEn: 'Cefixime (Suprax)',
-        nameAr: 'سيفيكسيم (مضاد حيوي فموي)',
-        aliases: ['suprax', 'سيفيكسيم', 'سوبراكس'],
-        ddiKeys: ['cephalosporin'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'cfx_100_5', label: 'معلق 100 ملغ / 5 مل', mg: 100, ml: 5 },
-          { id: 'cfx_400_tab', label: 'أقراص 400 ملغ', mg: 400, ml: 1, unitName: 'قرص' }
-        ],
-        indications: [
-          { id: 'cfx_mild_uti', label: 'Mild-to-Moderate UTI / Pharyngitis (خفيف إلى متوسط)', doseMgPerKgPerDay: 8, dosesPerDay: 1, frequencyText: 'مرة واحدة يومياً', durationText: '5 - 7 أيام', maxSingleDoseMg: 400, maxDailyDoseMg: 400, formulaText: '8 ملغ/كغ/يوم', sourceText: 'AAP / Medscape', notes: 'يُعدّل في القصور الكلوي الشديد.' },
-          { id: 'cfx_mod_otitis', label: 'التهاب أذن وسطى / Moderate-to-Severe Infection (عدوى متوسطة إلى شديدة)', doseMgPerKgPerDay: 8, dosesPerDay: 2, frequencyText: 'كل 12 ساعة', durationText: '7 - 10 أيام', maxSingleDoseMg: 400, maxDailyDoseMg: 400, formulaText: '8 ملغ/كغ/يوم مقسمة كل 12 ساعة', sourceText: 'AAP / Medscape', notes: 'تُفضل المتابعة السريرية في الحالات الشديدة.' }
-        ],
-        contraindications: ['حساسية السيفالوسبورينات'],
-        interactions: ['Carbamazepine', 'Warfarin']
-      },
-      {
-        id: 'ors_rehydration',
-        category: 'gi',
-        nameEn: 'Oral Rehydration Salts (ORS)',
-        nameAr: 'محلول الإماهة الفموية (ORS)',
-        aliases: ['ors', 'إماهة', 'جفاف', 'إسهال'],
-        ddiKeys: ['electrolytes'],
-        formulations: [
-          { id: 'ors_pkt', label: 'كيس يُحل في 200 - 1000 مل (حسب النشرة)', mg: 1, ml: 1, isAdultReference: true }
-        ],
-        indications: [
-          { id: 'ors_dehydration', label: 'تعويض السوائل في الإسهال والقيء', isAdultReference: true, dosesPerDay: 4, frequencyText: 'رشفات متكررة بعد كل تبرز أو قيء', durationText: 'حتى تحسن الإماهة', formulaText: 'حسب خطة WHO (A / B / C)', sourceText: 'WHO / UNICEF', notes: 'الركيزة الأساسية لعلاج الجفاف مع الزنك.' }
-        ],
-        contraindications: ['انسداد معوي أو قيء غير مسيطر عليه مطلقاً'],
-        interactions: ['تُراعى الشوارد مع مدرات البول أو مثبطات ACE']
-      },
-      {
-        id: 'nystatin_oral',
-        category: 'gi',
-        nameEn: 'Nystatin Oral Suspension',
-        nameAr: 'نيستاتين (معلق فموي للفطريات)',
-        aliases: ['nystatin', 'mycostatin', 'نيستاتين', 'فطريات الفم'],
-        ddiKeys: ['antifungal_topical'],
-        formulations: [
-          { id: 'nys_100k_1', label: 'معلق 100,000 وحدة / 1 مل', mg: 100000, ml: 1, unitName: 'IU' }
-        ],
-        indications: [
-          { id: 'nys_thrush', label: 'القلاع الفموي (Oral Candidiasis)', stepRule: 'nystatin_thrush', dosesPerDay: 4, frequencyText: '4 مرات يومياً بعد الرضاعة/الأكل', durationText: '7 - 14 يوماً', formulaText: 'رضع: 1 مل • أطفال/بالغين: 1-2 مل', sourceText: 'IDSA / Medscape', notes: 'يُوزع على جانبي الفم ويُتجنب البلع السريع للرضع.' }
-        ],
-        contraindications: ['حساسية نيستاتين'],
-        interactions: ['تداخلات جهازية محدودة جداً']
-      },
-     
-     
-      {
-        id: 'acyclovir_oral',
-        category: 'antibiotic',
-        nameEn: 'Acyclovir (Zovirax)',
-        nameAr: 'أسيكلوفير (مضاد فيروسات)',
-        aliases: ['acyclovir', 'zovirax', 'أسيكلوفير', 'هربس'],
-        ddiKeys: ['antiviral'],
-        renalRule: { avoidBelow: 25, cautionBelow: 50, metric: 'crcl' },
-        formulations: [
-          { id: 'acy_200_5', label: 'معلق 200 ملغ / 5 مل', mg: 200, ml: 5 },
-          { id: 'acy_400_tab', label: 'أقراص 400 ملغ', mg: 400, ml: 1, unitName: 'قرص' }
-        ],
-        indications: [
-          { id: 'acy_hsv', label: 'عدوى الهربس / الحماق (حسب البروتوكول)', doseMgPerKgPerDay: 40, dosesPerDay: 4, frequencyText: '4 مرات يومياً', durationText: '5 - 7 أيام', maxSingleDoseMg: 800, maxDailyDoseMg: 3200, formulaText: '20 - 80 ملغ/كغ/يوم (حسب الاستطباب)', sourceText: 'CDC / AAP', notes: 'إماهة جيدة لحماية الكلى.' }
-        ],
-        contraindications: ['حساسية أسيكلوفير'],
-        interactions: ['Nephrotoxic agents', 'Probenecid']
-      },
-     
-      {
-        id: 'fexofenadine',
-        category: 'allergy',
-        nameEn: 'Fexofenadine (Telfast / Allegra)',
-        nameAr: 'فيكسوفينادين (مضاد هستامين غير منوم)',
-        aliases: ['fexofenadine', 'telfast', 'allegra', 'فيكسوفينادين', 'تلفاست'],
-        ddiKeys: ['antihistamine'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'fexo_30_5', label: 'معلق 30 ملغ / 5 مل', mg: 30, ml: 5 },
-          { id: 'fexo_120_tab', label: 'أقراص 120 ملغ', mg: 120, ml: 1, unitName: 'قرص', isAdultReference: true },
-          { id: 'fexo_180_tab', label: 'أقراص 180 ملغ', mg: 180, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'fexo_allergy', label: 'حساسية الأنف والشرى', stepRule: 'fexofenadine', dosesPerDay: 2, frequencyText: 'أطفال: مرتين يومياً • بالغين: 120-180 ملغ مرة يومياً', durationText: 'حسب الأعراض', formulaText: '6m-1y: 15mg مرتين • 2-11y: 30mg مرتين • ≥12y: 120-180mg', sourceText: 'FDA / Medscape', notes: 'يُفصل عن عصائر الفاكهة ومضادات الحموضة المحتوية على الألمنيوم/المغنيسيوم.' }
-        ],
-        contraindications: ['حساسية فيكسوفينادين'],
-        interactions: ['مضادات الحموضة (Al/Mg)', 'Erythromycin / Ketoconazole']
-      },
-      {
-        id: 'levocetirizine',
-        category: 'allergy',
-        nameEn: 'Levocetirizine (Xyzal)',
-        nameAr: 'ليفوسيتيريزين (مضاد هستامين)',
-        aliases: ['levocetirizine', 'xyzal', 'ليفوسيتيريزين', 'كزال'],
-        ddiKeys: ['antihistamine'],
-        minAgeMonths: 6,
-        formulations: [
-          { id: 'levo_2_5_5', label: 'شراب 2.5 ملغ / 5 مل', mg: 2.5, ml: 5 },
-          { id: 'levo_5_tab', label: 'أقراص 5 ملغ', mg: 5, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'levo_allergy', label: 'حساسية الأنف والشرى المزمنة', stepRule: 'levocetirizine', dosesPerDay: 1, frequencyText: 'مرة واحدة يومياً مساءً', durationText: 'حسب الأعراض', formulaText: '6m-5y: 1.25mg • 6-11y: 2.5mg • ≥12y: 5mg', sourceText: 'FDA / Medscape', notes: 'تُعدّل الجرعة في القصور الكلوي.' }
-        ],
-        contraindications: ['حساسية ليفوسيتيريزين أو سيتيريزين', 'قصور كلوي شديد بدون تعديل'],
-        interactions: ['مثبطات الجهاز العصبي المركزي', 'الكحول']
-      },
-      {
-        id: 'chlorpheniramine',
-        category: 'allergy',
-        nameEn: 'Chlorpheniramine (Piriton / Allergex)',
-        nameAr: 'كلورفينيرامين (مضاد هستامين تقليدي)',
-        aliases: ['chlorpheniramine', 'piriton', 'كلورفينيرامين', 'بيريتون'],
-        ddiKeys: ['antihistamine'],
-        minAgeMonths: 12,
-        formulations: [
-          { id: 'cpm_2_5', label: 'شراب 2 ملغ / 5 مل', mg: 2, ml: 5 },
-          { id: 'cpm_4_tab', label: 'أقراص 4 ملغ', mg: 4, ml: 1, unitName: 'قرص', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'cpm_allergy', label: 'أعراض تحسسية قصيرة المدى', stepRule: 'chlorpheniramine', dosesPerDay: 3, frequencyText: 'كل 6 - 8 ساعات (حد أقصى يومي حسب العمر)', durationText: '1 - 5 أيام', formulaText: '1-5y: 1mg • 6-11y: 2mg • ≥12y: 4mg', sourceText: 'BNF / Medscape', notes: 'يسبب نعاساً واضحاً؛ يُتجنب في الرضع.' }
-        ],
-        contraindications: ['حديثي الولادة والرضع', 'نوبة ربو حادة'],
-        interactions: ['مثبطات CNS', 'MAOIs', 'مضادات الكولين']
-      },
-      {
-        id: 'nitrofurantoin',
-        category: 'antibiotic',
-        nameEn: 'Nitrofurantoin (Macrodantin / Furadantin)',
-        nameAr: 'نيتروفيورانتوين (التهاب المسالك البولية السفلى)',
-        aliases: ['nitrofurantoin', 'macrodantin', 'نيتروفيورانتوين'],
-        ddiKeys: ['urinary_antiseptic'],
-        minAgeMonths: 1,
-        formulations: [
-          { id: 'nf_25_5', label: 'معلق 25 ملغ / 5 مل', mg: 25, ml: 5 },
-          { id: 'nf_100_cap', label: 'كبسولة 100 ملغ', mg: 100, ml: 1, unitName: 'كبسولة', isAdultReference: true }
-        ],
-        indications: [
-          { id: 'nf_uti', label: 'التهاب المثانة البولية غير المصحوب بحمى', doseMgPerKgPerDay: 6, dosesPerDay: 4, frequencyText: 'كل 6 ساعات مع الطعام', durationText: '5 - 7 أيام', maxSingleDoseMg: 100, maxDailyDoseMg: 400, formulaText: '5 - 7 ملغ/كغ/يوم (أطفال) • 100mg مرتين/يوم (بالغين)', sourceText: 'IDSA / AAP', notes: 'لا يُستخدم في التهاب الكلى الصاعد أو قصور كلوي شديد.' }
-        ],
-        contraindications: ['قصور كلوي شديد (CrCl < 30)', 'نقص G6PD في الحمل أو حديثي الولادة'],
-        interactions: ['Magnesium trisilicate', 'Probenecid']
-      },
-     
-    ];
+    const MEDICATIONS = [];
+    let dataVersion = 0;
+    const DATA_KEY = 'radi_dose_data';
+    function validData(d) {
+      const pos = v => typeof v === 'number' && isFinite(v) && v > 0;
+      const safe = v => typeof v === 'string' ? !/<[a-z\/!]/i.test(v) : (v && typeof v === 'object' ? Object.values(v).every(safe) : true);
+      try {
+        return pos(d.version) && d.medications.length > 0 && safe(d) && d.medications.every(m =>
+          m.id && m.nameEn && m.nameAr && m.formulations.length && m.indications.length &&
+          m.formulations.every(f => f.id && pos(f.mg) && pos(f.ml)) &&
+          m.indications.every(i => i.id && !i.stepRule &&
+            ['doseMgPerKgPerDose','doseMgPerKgPerDay','fixedMg','maxSingleDoseMg','maxDailyDoseMg','dosesPerDay'].every(k => i[k] == null || pos(i[k])) &&
+            (!i.ageSteps || (i.ageSteps.every(s => pos(s.mg)) && !i.ageSteps[i.ageSteps.length - 1].underMonths)) &&
+            (i.isAdultReference || m.formulations.every(f => f.isAdultReference) || i.ageSteps || i.fixedMg || i.doseMgPerKgPerDose || i.doseMgPerKgPerDay)));
+      } catch { return false; }
+    }
+    function useData(d) {
+      if (!validData(d) || d.version <= dataVersion) return false;
+      dataVersion = d.version;
+      MEDICATIONS.splice(0, MEDICATIONS.length, ...d.medications);
+      const badge = document.getElementById('drug-count-badge');
+      if (badge) badge.textContent = `${MEDICATIONS.length} دواء • بيانات ${dataVersion}`;
+      document.getElementById('result-section').classList.add('hidden');
+      populateDrugDropdown(drugSelect.value);
+      return true;
+    }
+    async function loadData() {
+      useData(window.BUNDLED_DATA);
+      try { useData(JSON.parse(localStorage.getItem(DATA_KEY))); } catch {}
+      try {
+        const r = await fetch((window.DATA_URL || 'medications.json') + '?t=' + Date.now(), { cache: 'no-store' });
+        const d = await r.json();
+        const hadData = dataVersion > 0;
+        if (useData(d)) {
+          try { localStorage.setItem(DATA_KEY, JSON.stringify(d)); } catch {}
+          if (hadData) showToast('تم تحديث بيانات الأدوية');
+        }
+      } catch {}
+      if (!dataVersion) showError('تعذر تحميل بيانات الأدوية. تحقق من الاتصال وأعد فتح التطبيق.');
+    }
+    function showError(msg) {
+      const e = document.getElementById('error-box');
+      e.textContent = msg; e.classList.remove('hidden');
+      document.getElementById('result-section').classList.add('hidden');
+    }
     let currentCategory = 'all';
     let activeDrug = null;
     let lastShareText = '';
@@ -1128,10 +349,10 @@
           try { lucide.createIcons(); } catch (e) {}
         }
         const badge = document.getElementById('drug-count-badge');
-        if (badge) badge.textContent = `${MEDICATIONS.length} دواء`;
+        
         bindCategories();
-        populateDrugDropdown();
         renderHistory();
+        setTimeout(loadData, 0);
         const calcBtn = document.getElementById('calculate-btn');
         const resetBtn = document.getElementById('reset-btn');
         if (calcBtn) calcBtn.addEventListener('click', () => calculateDose(true));
@@ -1182,6 +403,7 @@
 
     function onDrugChange(formId = null, indId = null) {
       const med = MEDICATIONS.find(m => m.id === drugSelect.value) || MEDICATIONS[0];
+      if (!med) return;
       activeDrug = med;
       formulationSelect.innerHTML = med.formulations.map(f => `<option value="${f.id}">${f.label}</option>`).join('');
       indicationSelect.innerHTML = med.indications.map(i => `<option value="${i.id}">${i.label}</option>`).join('');
@@ -1205,6 +427,7 @@
       const errBox = document.getElementById('error-box');
       errBox.classList.add('hidden');
       const med = MEDICATIONS.find(m => m.id === drugSelect.value);
+      if (!med) return;
       const form = med.formulations.find(f => f.id === formulationSelect.value) || med.formulations[0];
       const ind = med.indications.find(i => i.id === indicationSelect.value) || med.indications[0];
       activeDrug = med;
@@ -1222,11 +445,13 @@
         }
       }
 
+      if (ind.onlyForm && form.id !== ind.onlyForm) return showError(`هذا البروتوكول خاص بتركيز: ${med.formulations.find(f => f.id === ind.onlyForm).label}. اختره من القائمة.`);
+      if (med.minAgeMonths && ageMonths !== null && ageMonths < med.minAgeMonths) return showError(`لا يُحسب: هذا الدواء غير مناسب دون ${med.minAgeMonths} شهر.`);
+      if (!isRef && ind.ageSteps && ageMonths === null) return showError('أدخل العمر، لأن جرعة هذا الدواء تعتمد عليه.');
+      if ((ind.excludeForms || []).includes(form.id)) return showError('هذا التركيز غير مناسب لهذا الاستطباب (الحجم كبير جداً). اختر تركيزاً أعلى.');
       const alerts = [];
+      if (med.minAgeMonths && ageMonths === null) alerts.push(`تأكد أن العمر ${med.minAgeMonths} شهر أو أكثر.`);
       if (estWeight) alerts.push(`تم تقدير الوزن من العمر ليكون ≈ ${weight} كغ.`);
-      if (med.minAgeMonths && ageMonths !== null && ageMonths < med.minAgeMonths) {
-        alerts.push(`تحذير عمري: الدواء غير مفضل دون ${med.minAgeMonths} شهر.`);
-      }
 
       const alertsEl = document.getElementById('res-alerts');
       if (alerts.length) {
@@ -1247,21 +472,9 @@
       } else {
         let singleMg = 0;
         const doses = ind.dosesPerDay || 1;
-        if (ind.stepRule) {
-          const m = ageMonths ?? (weight < 10 ? 12 : weight < 18 ? 48 : 96);
-          if (ind.stepRule === 'cetirizine') singleMg = m < 24 ? 2.5 : (weight >= 15 ? 5 : 2.5);
-          else if (ind.stepRule === 'loratadine') singleMg = m < 72 ? 5 : 10;
-          else if (ind.stepRule === 'desloratadine_mild' || ind.stepRule === 'desloratadine_mod') singleMg = m < 12 ? 1 : (m < 72 ? 1.25 : (m < 144 ? 2.5 : 5));
-          else if (ind.stepRule === 'fexofenadine') singleMg = m < 24 ? 15 : (m < 144 ? 30 : 120);
-          else if (ind.stepRule === 'levocetirizine') singleMg = m < 72 ? 1.25 : (m < 144 ? 2.5 : 5);
-          else if (ind.stepRule === 'chlorpheniramine') singleMg = m < 72 ? 1 : (m < 144 ? 2 : 4);
-          else if (ind.stepRule === 'montelukast') singleMg = m < 72 ? 4 : 5;
-          else if (ind.stepRule === 'albendazole_standard') singleMg = m < 24 ? 200 : 400;
-          else if (ind.stepRule === 'mebendazole_pinworm') singleMg = 100;
-          else if (ind.stepRule === 'vit_d_proph') singleMg = 400;
-          else if (ind.stepRule === 'zinc_diarrhea') singleMg = m < 6 ? 10 : 20;
-          else if (ind.stepRule === 'nystatin_thrush') singleMg = m < 12 ? 100000 : 150000;
-          else if (ind.stepRule === 'azithromycin_cap') singleMg = weight * 10;
+        if (ind.ageSteps) {
+          const s = ind.ageSteps.find(x => !x.underMonths || ageMonths < x.underMonths);
+          singleMg = (s.mgUnder15kg && weight < 15) ? s.mgUnder15kg : s.mg;
          } else if (typeof ind.fixedMg === 'number') {
       singleMg = ind.fixedMg; 
         } else if (ind.doseMgPerKgPerDose) {
@@ -1273,17 +486,21 @@
         if (ind.maxSingleDoseMg && singleMg > ind.maxSingleDoseMg) singleMg = ind.maxSingleDoseMg;
         if (ind.maxDailyDoseMg && singleMg * doses > ind.maxDailyDoseMg) singleMg = ind.maxDailyDoseMg / doses;
 
-        const unit = form.unitName || 'مل';
+        const isIU = form.unitName === 'IU';
+        const unit = isIU ? 'مل' : (form.unitName || 'مل');
         const rawQty = (singleMg / form.mg) * form.ml;
-        const qty = Math.round(rawQty * 10) / 10;
+        const dp = form.isDrops ? 100 : 10;
+        const qty = Math.round(rawQty * dp) / dp;
+        if (ind.exactStrength && form.mg !== singleMg) return showError(`الجرعة ${singleMg} ملغ: اختر تركيز ${singleMg} ملغ من القائمة.`);
+        if (unit === 'مل' && qty > 30) return showError(`الحجم ${qty} مل للجرعة كبير جداً. اختر تركيزاً أعلى وتأكد من الوزن.`);
         const actualMg = Math.round(((qty / form.ml) * form.mg) * 100) / 100;
         const dailyQty = Math.round(qty * doses * 10) / 10;
         const dailyMg = Math.round(actualMg * doses * 100) / 100;
 
-        document.getElementById('res-dose-ml').textContent = qty.toFixed(1);
+        document.getElementById('res-dose-ml').textContent = String(Number(qty.toFixed(2)));
         document.getElementById('res-dose-unit').textContent = unit;
-        document.getElementById('res-dose-mg').textContent = `تعادل ${actualMg} ${unit === 'IU' ? 'IU' : 'ملغ'} لكل جرعة`;
-        document.getElementById('res-daily-total').textContent = `الإجمالي اليومي: ${dailyQty.toFixed(1)} ${unit} (${dailyMg} ${unit === 'IU' ? 'IU' : 'ملغ'})`;
+        document.getElementById('res-dose-mg').textContent = `تعادل ${actualMg} ${isIU ? 'IU' : 'ملغ'} لكل جرعة`;
+        document.getElementById('res-daily-total').textContent = `الإجمالي اليومي: ${Number((qty * doses).toFixed(2))} ${unit} (${dailyMg} ${isIU ? 'IU' : 'ملغ'})`;
       }
 
       document.getElementById('res-frequency').textContent = ind.frequencyText;
@@ -1318,6 +535,7 @@
 
       renderRenalAlertsForDrug(med, getRenalState());
       document.getElementById('result-section').classList.remove('hidden');
+      if (saveHist) document.getElementById('result-section').scrollIntoView({ behavior: 'smooth', block: 'start' });
 
       lastShareText = [
         `RadiDose — ${med.nameEn} (${med.nameAr})`,
@@ -1393,21 +611,7 @@ function copyResultText() {
 }
     
   </script>
-<div class="no-print fixed top-14 left-4 z-50 flex flex-col items-start gap-2">
-  <a
-    href="https://www.facebook.com/Topradyrady"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="صفحة فيسبوك"
-    class="inline-flex items-center gap-2 rounded-full bg-[#1877F2] px-4 py-2.5 text-xs font-bold text-white shadow-lg transition hover:bg-[#1464cc]"
-  >
-    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z" />
-    </svg>
-    <span>صفحة فيسبوك</span>
-  </a>
- 
-</div>
+
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "15dcd88340b4418e93c554e0d1295672"}'></script><!-- End Cloudflare Web Analytics -->
 <script>
   if ('serviceWorker' in navigator) {

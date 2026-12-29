@@ -1,0 +1,2578 @@
+{
+ "version": 1,
+ "medications": [
+  {
+   "id": "paracetamol",
+   "category": "analgesic",
+   "nameEn": "Paracetamol (Acetaminophen)",
+   "nameAr": "باراسيتامول (خافض حرارة ومسكن)",
+   "aliases": [
+    "panadol",
+    "adol",
+    "باراسيتامول",
+    "بنادول"
+   ],
+   "ddiKeys": [
+    "paracetamol"
+   ],
+   "formulations": [
+    {
+     "id": "para_120_5",
+     "label": "شراب 120 ملغ / 5 مل",
+     "mg": 120,
+     "ml": 5
+    },
+    {
+     "id": "para_250_5",
+     "label": "شراب 250 ملغ / 5 مل",
+     "mg": 250,
+     "ml": 5
+    },
+    {
+     "id": "para_100_1",
+     "label": "نقط 100 ملغ / 1 مل",
+     "mg": 100,
+     "ml": 1,
+     "isDrops": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "para_fever_mild",
+     "label": "Mild Fever / Minor Pain (حرارة خفيفة / ألم بسيط)",
+     "doseMgPerKgPerDose": 12,
+     "dosesPerDay": 4,
+     "frequencyText": "كل 6 ساعات (حتى 4 مرات يومياً)",
+     "durationText": "1 - 3 أيام",
+     "maxSingleDoseMg": 1000,
+     "maxDailyDoseMg": 4000,
+     "formulaText": "10 - 15 ملغ/كغ/جرعة",
+     "sourceText": "Medscape / Harriet Lane",
+     "notes": "ابدأ بالحد الأدنى الفعال وتجنب جمع مستحضرات الباراسيتامول."
+    },
+    {
+     "id": "para_fever_mod",
+     "label": "Moderate-to-High Fever / Moderate Pain (حرارة متوسطة إلى مرتفعة)",
+     "doseMgPerKgPerDose": 15,
+     "dosesPerDay": 4,
+     "frequencyText": "كل 6 ساعات (حتى 4 مرات يومياً)",
+     "durationText": "3 - 5 أيام",
+     "maxSingleDoseMg": 1000,
+     "maxDailyDoseMg": 4000,
+     "formulaText": "15 ملغ/كغ/جرعة",
+     "sourceText": "Medscape / Harriet Lane",
+     "notes": "تأكد من عدم تجاوز الجرعة اليومية القصوى."
+    }
+   ],
+   "contraindications": [
+    "قصور كبدي حاد أو حساسية للمادة"
+   ],
+   "interactions": [
+    "جرعات عالية من الكحول / أدوية سمية الكبد"
+   ]
+  },
+  {
+   "id": "ibuprofen",
+   "category": "analgesic",
+   "nameEn": "Ibuprofen (Brufen /",
+   "nameAr": "إيبوبروفين (خافض حرارة ومضاد التهاب)",
+   "aliases": [
+    "brufen",
+    "advil",
+    "بروفين",
+    "إيبوبروفين"
+   ],
+   "ddiKeys": [
+    "nsaid"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "ibu_100_5",
+     "label": "شراب 100 ملغ / 5 مل",
+     "mg": 100,
+     "ml": 5
+    },
+    {
+     "id": "ibu_200_5",
+     "label": "شراب فورت 200 ملغ / 5 مل",
+     "mg": 200,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "ibu_mild",
+     "label": "Mild Pain / Inflammation (ألم أو التهاب خفيف)",
+     "doseMgPerKgPerDose": 7.5,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات بعد الطعام",
+     "durationText": "2 - 3 أيام",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 1200,
+     "formulaText": "5 - 10 ملغ/كغ/جرعة",
+     "sourceText": "Medscape / Harriet Lane",
+     "notes": "يُعطى بعد الطعام وتجنب في الجفاف الشديد."
+    },
+    {
+     "id": "ibu_mod_sev",
+     "label": "Moderate-to-Severe Fever / Inflammation (حرارة مرتفعة / التهاب شديد)",
+     "doseMgPerKgPerDose": 10,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات بعد الطعام",
+     "durationText": "3 - 5 أيام",
+     "maxSingleDoseMg": 600,
+     "maxDailyDoseMg": 2400,
+     "formulaText": "10 ملغ/كغ/جرعة",
+     "sourceText": "Medscape / Harriet Lane",
+     "notes": "راقب الإماهة والوظيفة الكلوية."
+    }
+   ],
+   "contraindications": [
+    "دون 6 أشهر",
+    "قرحة هضمية أو قصور كلوي شديد"
+   ],
+   "interactions": [
+    "NSAIDs أخرى",
+    "مضادات التخثر",
+    "ACEi / ARBs"
+   ]
+  },
+  {
+   "id": "diclofenac",
+   "category": "analgesic",
+   "nameEn": "Diclofenac (Voltaren / Cataflam /",
+   "nameAr": "ديكلوفيناك (تحاميل / مسكن)",
+   "aliases": [
+    "voltaren",
+    "cataflam",
+    "فولتارين",
+    "كاتافلام"
+   ],
+   "ddiKeys": [
+    "nsaid"
+   ],
+   "minAgeMonths": 12,
+   "formulations": [
+    {
+     "id": "dic_12_5",
+     "label": "تحاميل 12.5 ملغ",
+     "mg": 12.5,
+     "ml": 1,
+     "unitName": "تحميلة"
+    },
+    {
+     "id": "dic_25",
+     "label": "تحاميل 25 ملغ",
+     "mg": 25,
+     "ml": 1,
+     "unitName": "تحميلة"
+    }
+   ],
+   "indications": [
+    {
+     "id": "dic_pain",
+     "label": "Acute Pain / Inflammation — Severe (ألم حاد / التهاب ≥ سنة)",
+     "doseMgPerKgPerDay": 1.5,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 8 - 12 ساعة",
+     "durationText": "1 - 3 أيام",
+     "maxSingleDoseMg": 50,
+     "maxDailyDoseMg": 150,
+     "formulaText": "0.5 - 2 ملغ/كغ/يوم",
+     "sourceText": "BNF for Children",
+     "notes": "تجنب في الجفاف أو الربو المحفز بالـ NSAIDs."
+    }
+   ],
+   "contraindications": [
+    "قرحة نشطة",
+    "قصور كلوي أو قلبي شديد",
+    "الحمل"
+   ],
+   "interactions": [
+    "NSAIDs",
+    "مضادات التخثر",
+    "Lithium"
+   ]
+  },
+  {
+   "id": "amoxicillin",
+   "category": "antibiotic",
+   "nameEn": "Amoxicillin",
+   "nameAr": "أموكسيسيلين",
+   "aliases": [
+    "amoxil",
+    "أموكسيسيلين"
+   ],
+   "ddiKeys": [
+    "penicillin"
+   ],
+   "formulations": [
+    {
+     "id": "amox_125_5",
+     "label": "معلق 125 ملغ / 5 مل",
+     "mg": 125,
+     "ml": 5
+    },
+    {
+     "id": "amox_250_5",
+     "label": "معلق 250 ملغ / 5 مل",
+     "mg": 250,
+     "ml": 5
+    },
+    {
+     "id": "amox_400_5",
+     "label": "معلق 400 ملغ / 5 مل",
+     "mg": 400,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "amox_std",
+     "label": "Mild-to-Moderate Pharyngitis / Tonsillitis (التهاب بلعوم أو لوزتين)",
+     "doseMgPerKgPerDay": 45,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 1000,
+     "maxDailyDoseMg": 3000,
+     "formulaText": "45 ملغ/كغ/يوم مقسمة كل 12 ساعة",
+     "sourceText": "AAP / Medscape",
+     "notes": "أكمل كورس المضاد الحيوي."
+    },
+    {
+     "id": "amox_high",
+     "label": "Severe AOM / Sinusitis (التهاب أذن وسطى حاد أو جيوب)",
+     "doseMgPerKgPerDay": 85,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة",
+     "durationText": "10 أيام",
+     "maxSingleDoseMg": 1500,
+     "maxDailyDoseMg": 4000,
+     "formulaText": "80 - 90 ملغ/كغ/يوم مقسمة كل 12 ساعة",
+     "sourceText": "AAP Guidelines",
+     "notes": "يُفضل التركيز العالي لتقليل الحجم."
+    }
+   ],
+   "contraindications": [
+    "حساسية البنسلين الشديدة"
+   ],
+   "interactions": [
+    "Methotrexate",
+    "Allopurinol"
+   ]
+  },
+  {
+   "id": "amox_clav",
+   "category": "antibiotic",
+   "nameEn": "Amoxicillin / Clavulanate (Augmentin /",
+   "nameAr": "أموكسيسيلين + كلافولانيك",
+   "aliases": [
+    "augmentin",
+    "أوجمنتين",
+    "اموكسيكلاف"
+   ],
+   "ddiKeys": [
+    "penicillin"
+   ],
+   "formulations": [
+    {
+     "id": "ac_156",
+     "label": "معلق 156.25/5 مل (125 أموكسي)",
+     "mg": 125,
+     "ml": 5
+    },
+    {
+     "id": "ac_312",
+     "label": "معلق 312.5/5 مل (250 أموكسي)",
+     "mg": 250,
+     "ml": 5
+    },
+    {
+     "id": "ac_457",
+     "label": "معلق 457/5 مل (400 أموكسي)",
+     "mg": 400,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "ac_std",
+     "label": "Moderate Respiratory / Skin Infection (عدوى تنفسية أو جلدية متوسطة)",
+     "doseMgPerKgPerDay": 40,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة مع الطعام",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 875,
+     "maxDailyDoseMg": 1750,
+     "formulaText": "40 ملغ/كغ/يوم (أموكسيسيلين)",
+     "sourceText": "Medscape",
+     "notes": "يُعطى مع بداية الوجبة."
+    },
+    {
+     "id": "ac_high",
+     "label": "Severe AOM / Pneumonia (التهاب أذن وسطى أو رئوي شديد)",
+     "doseMgPerKgPerDay": 90,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة مع الطعام",
+     "durationText": "10 أيام",
+     "maxSingleDoseMg": 2000,
+     "maxDailyDoseMg": 4000,
+     "formulaText": "90 ملغ/كغ/يوم (أموكسيسيلين)",
+     "sourceText": "AAP / IDSA",
+     "notes": "راجع نسبة الكلافولانيك لتجنب الإسهال."
+    }
+   ],
+   "contraindications": [
+    "حساسية البنسلين",
+    "يرقان ركودي سابق بالكلافولانيك"
+   ],
+   "interactions": [
+    "Warfarin",
+    "Methotrexate"
+   ]
+  },
+  {
+   "id": "azithromycin",
+   "category": "antibiotic",
+   "nameEn": "Azithromycin (Zithromax)",
+   "nameAr": "أزيثروميسين",
+   "aliases": [
+    "zithromax",
+    "أزيثروميسين"
+   ],
+   "ddiKeys": [
+    "macrolide",
+    "qt_prolonging"
+   ],
+   "formulations": [
+    {
+     "id": "azi_200_5",
+     "label": "معلق 200 ملغ / 5 مل",
+     "mg": 200,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "azi_mild_3d",
+     "label": "Mild-to-Moderate Infection — 3-Day Regimen (عدوى خفيفة إلى متوسطة)",
+     "doseMgPerKgPerDose": 10,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة واحدة يومياً",
+     "durationText": "3 أيام",
+     "maxSingleDoseMg": 500,
+     "maxDailyDoseMg": 500,
+     "formulaText": "10 ملغ/كغ/يوم",
+     "sourceText": "Medscape",
+     "notes": "انتبه لإطالة QT."
+    },
+    {
+     "id": "azi_cap_5d",
+     "label": "Severe / Community-Acquired Pneumonia — 5-Day Regimen (التهاب رئوي شديد)",
+     "dosesPerDay": 1,
+     "frequencyText": "اليوم 1: 10 ملغ/كغ • الأيام 2-5: 5 ملغ/كغ",
+     "durationText": "5 أيام",
+     "maxSingleDoseMg": 500,
+     "maxDailyDoseMg": 500,
+     "formulaText": "10 ملغ/كغ يوم 1 ثم 5 ملغ/كغ",
+     "sourceText": "AAP / IDSA",
+     "notes": "يُراجع حسب شدة الحالة والمزرعة.",
+     "doseMgPerKgPerDose": 10
+    }
+   ],
+   "contraindications": [
+    "حساسية الماكروليدات",
+    "إطالة QT"
+   ],
+   "interactions": [
+    "أدوية إطالة QT",
+    "Warfarin"
+   ]
+  },
+  {
+   "id": "clarithromycin",
+   "category": "antibiotic",
+   "nameEn": "Clarithromycin (Klacid /",
+   "nameAr": "كلاريثروميسين",
+   "aliases": [
+    "klacid",
+    "كلاريثروميسين"
+   ],
+   "ddiKeys": [
+    "clarithromycin",
+    "macrolide",
+    "qt_prolonging"
+   ],
+   "formulations": [
+    {
+     "id": "clar_125_5",
+     "label": "معلق 125 ملغ / 5 مل",
+     "mg": 125,
+     "ml": 5
+    },
+    {
+     "id": "clar_250_5",
+     "label": "معلق 250 ملغ / 5 مل",
+     "mg": 250,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "clar_std",
+     "label": "Moderate Respiratory / Skin Infection (التهابات تنفسية أو جلدية)",
+     "doseMgPerKgPerDay": 15,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 500,
+     "maxDailyDoseMg": 1000,
+     "formulaText": "15 ملغ/كغ/يوم مقسمة كل 12 ساعة",
+     "sourceText": "Medscape",
+     "notes": "تداخلات قوية مع الستاتينات والوارفارين."
+    }
+   ],
+   "contraindications": [
+    "حساسية الماكروليدات",
+    "إطالة QT"
+   ],
+   "interactions": [
+    "Simvastatin / Atorvastatin",
+    "Warfarin",
+    "Colchicine"
+   ]
+  },
+  {
+   "id": "cefuroxime",
+   "category": "antibiotic",
+   "nameEn": "Cefuroxime Axetil (Zinnat /",
+   "nameAr": "سيفوروكسيم",
+   "aliases": [
+    "zinnat",
+    "سيفوروكسيم",
+    "زينات"
+   ],
+   "ddiKeys": [
+    "cephalosporin"
+   ],
+   "formulations": [
+    {
+     "id": "cfx_125_5",
+     "label": "معلق 125 ملغ / 5 مل",
+     "mg": 125,
+     "ml": 5
+    },
+    {
+     "id": "cfx_250_5",
+     "label": "معلق 250 ملغ / 5 مل",
+     "mg": 250,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "cfx_pharyngitis",
+     "label": "Mild-to-Moderate Pharyngitis / Tonsillitis (خفيف إلى متوسط)",
+     "doseMgPerKgPerDay": 20,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة بعد الطعام",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 250,
+     "maxDailyDoseMg": 500,
+     "formulaText": "20 ملغ/كغ/يوم",
+     "sourceText": "Medscape",
+     "notes": "يُعطى بعد الطعام."
+    },
+    {
+     "id": "cfx_otitis",
+     "label": "Severe AOM / Sinusitis (شديد: أذن وسطى / جيوب)",
+     "doseMgPerKgPerDay": 30,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة بعد الطعام",
+     "durationText": "10 أيام",
+     "maxSingleDoseMg": 500,
+     "maxDailyDoseMg": 1000,
+     "formulaText": "30 ملغ/كغ/يوم",
+     "sourceText": "AAP",
+     "notes": "يُرج جيداً."
+    }
+   ],
+   "contraindications": [
+    "حساسية السيفالوسبورينات"
+   ],
+   "interactions": [
+    "مضادات الحموضة / PPIs"
+   ]
+  },
+  {
+   "id": "cephalexin",
+   "category": "antibiotic",
+   "nameEn": "Cephalexin (Keflex /",
+   "nameAr": "سيفاليكسين",
+   "aliases": [
+    "keflex",
+    "سيفاليكسين"
+   ],
+   "ddiKeys": [
+    "cephalosporin"
+   ],
+   "formulations": [
+    {
+     "id": "ceph_125_5",
+     "label": "معلق 125 ملغ / 5 مل",
+     "mg": 125,
+     "ml": 5
+    },
+    {
+     "id": "ceph_250_5",
+     "label": "معلق 250 ملغ / 5 مل",
+     "mg": 250,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "ceph_skin",
+     "label": "Mild-to-Moderate Skin / UTI (التهابات الجلد أو المسالك)",
+     "doseMgPerKgPerDay": 35,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات",
+     "durationText": "7 أيام",
+     "maxSingleDoseMg": 1000,
+     "maxDailyDoseMg": 4000,
+     "formulaText": "25 - 50 ملغ/كغ/يوم",
+     "sourceText": "Harriet Lane",
+     "notes": "يُحفظ في الثلاجة بعد الحل."
+    }
+   ],
+   "contraindications": [
+    "حساسية السيفالوسبورينات"
+   ],
+   "interactions": [
+    "Metformin"
+   ]
+  },
+  {
+   "id": "ceftriaxone",
+   "category": "antibiotic",
+   "nameEn": "Ceftriaxone (IM/IV)",
+   "nameAr": "سيفترياكسون",
+   "aliases": [
+    "rocephin",
+    "سيفترياكسون"
+   ],
+   "ddiKeys": [
+    "cephalosporin"
+   ],
+   "formulations": [
+    {
+     "id": "ctx_250",
+     "label": "فيال 250 ملغ",
+     "mg": 250,
+     "ml": 1,
+     "unitName": "فيال"
+    },
+    {
+     "id": "ctx_500",
+     "label": "فيال 500 ملغ",
+     "mg": 500,
+     "ml": 1,
+     "unitName": "فيال"
+    },
+    {
+     "id": "ctx_1000",
+     "label": "فيال 1000 ملغ",
+     "mg": 1000,
+     "ml": 1,
+     "unitName": "فيال"
+    }
+   ],
+   "indications": [
+    {
+     "id": "ctx_std",
+     "label": "Moderate-to-Severe Infection (عدوى متوسطة إلى شديدة)",
+     "doseMgPerKgPerDay": 50,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً (أو كل 12 ساعة)",
+     "durationText": "3 - 7 أيام",
+     "maxSingleDoseMg": 2000,
+     "maxDailyDoseMg": 4000,
+     "formulaText": "50 - 75 ملغ/كغ/يوم",
+     "sourceText": "Medscape",
+     "notes": "لا يُخلط مع الكالسيوم الوريدي."
+    }
+   ],
+   "contraindications": [
+    "فرط بيليروبين الدم في حديثي الولادة"
+   ],
+   "interactions": [
+    "محاليل الكالسيوم الوريدية"
+   ]
+  },
+  {
+   "id": "cotrimoxazole",
+   "category": "antibiotic",
+   "nameEn": "Co-trimoxazole (Septrin)",
+   "nameAr": "كوتريموكسازول / سيبترين",
+   "aliases": [
+    "septrin",
+    "bactrim",
+    "سيبترين"
+   ],
+   "ddiKeys": [
+    "sulfonamide"
+   ],
+   "minAgeMonths": 2,
+   "formulations": [
+    {
+     "id": "tmp_40_5",
+     "label": "معلق 40 ملغ TMP / 5 مل",
+     "mg": 40,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "tmp_uti",
+     "label": "Uncomplicated UTI (التهابات المسالك البولية)",
+     "doseMgPerKgPerDay": 8,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة",
+     "durationText": "3 - 7 أيام",
+     "maxSingleDoseMg": 160,
+     "maxDailyDoseMg": 320,
+     "formulaText": "8 ملغ/كغ/يوم (TMP)",
+     "sourceText": "AAP",
+     "notes": "إماهة جيدة."
+    }
+   ],
+   "contraindications": [
+    "أقل من شهرين",
+    "نقص G6PD"
+   ],
+   "interactions": [
+    "Warfarin",
+    "Methotrexate"
+   ]
+  },
+  {
+   "id": "erythromycin",
+   "category": "antibiotic",
+   "nameEn": "Erythromycin",
+   "nameAr": "إريثروميسين",
+   "aliases": [
+    "إريثروميسين"
+   ],
+   "ddiKeys": [
+    "macrolide",
+    "qt_prolonging"
+   ],
+   "formulations": [
+    {
+     "id": "ery_200_5",
+     "label": "معلق 200 ملغ / 5 مل",
+     "mg": 200,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "ery_std",
+     "label": "Mild-to-Moderate Respiratory / Skin (التهابات تنفسية أو جلدية)",
+     "doseMgPerKgPerDay": 40,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 6 - 8 ساعات",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 500,
+     "maxDailyDoseMg": 2000,
+     "formulaText": "40 ملغ/كغ/يوم",
+     "sourceText": "Medscape",
+     "notes": "راجع إطالة QT."
+    }
+   ],
+   "contraindications": [
+    "حساسية الماكروليدات",
+    "إطالة QT"
+   ],
+   "interactions": [
+    "Simvastatin",
+    "Warfarin"
+   ]
+  },
+  {
+   "id": "metronidazole",
+   "category": "antibiotic",
+   "nameEn": "Metronidazole (Flagyl /",
+   "nameAr": "ميترونيدازول — فلاجيل",
+   "aliases": [
+    "flagyl",
+    "فلاجيل",
+    "ميترونيدازول"
+   ],
+   "ddiKeys": [
+    "metronidazole"
+   ],
+   "formulations": [
+    {
+     "id": "metro_125_5",
+     "label": "معلق 125 ملغ / 5 مل (Flagyl)",
+     "mg": 125,
+     "ml": 5
+    },
+    {
+     "id": "metro_200_5",
+     "label": "معلق 200 ملغ / 5 مل (Flagyl)",
+     "mg": 200,
+     "ml": 5
+    },
+    {
+     "id": "metro_250_tab",
+     "label": "أقراص 250 ملغ",
+     "mg": 250,
+     "ml": 1,
+     "unitName": "قرص"
+    },
+    {
+     "id": "metro_500_tab",
+     "label": "أقراص 500 ملغ",
+     "mg": 500,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "metro_anaerobic",
+     "label": "Anaerobic / Dental Infection (عدوى بكتيرية لاهوائية / أسنان)",
+     "doseMgPerKgPerDay": 30,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 500,
+     "maxDailyDoseMg": 1500,
+     "formulaText": "30 ملغ/كغ/يوم مقسمة كل 8 ساعات",
+     "sourceText": "Medscape",
+     "notes": "يُمنع الكحول تماماً."
+    },
+    {
+     "id": "metro_giardia",
+     "label": "داء الجيارديا (Giardiasis)",
+     "doseMgPerKgPerDay": 15,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات",
+     "durationText": "5 - 7 أيام",
+     "maxSingleDoseMg": 250,
+     "maxDailyDoseMg": 750,
+     "formulaText": "15 ملغ/كغ/يوم مقسمة كل 8 ساعات",
+     "sourceText": "CDC",
+     "notes": "يُعطى مع أو بعد الطعام."
+    },
+    {
+     "id": "metro_amoeba",
+     "label": "داء الأميبا المعوي (Amoebiasis)",
+     "doseMgPerKgPerDay": 35,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 750,
+     "maxDailyDoseMg": 2250,
+     "formulaText": "35 - 50 ملغ/كغ/يوم",
+     "sourceText": "WHO",
+     "notes": "يُتبع بعلاج قاتل للأكياس حسب البروتوكول."
+    }
+   ],
+   "contraindications": [
+    "حساسية النيتروإيميدازول",
+    "الثلث الأول من الحمل (تُراجع الضرورة)"
+   ],
+   "interactions": [
+    "Warfarin",
+    "Lithium",
+    "Phenytoin"
+   ]
+  },
+  {
+   "id": "cetirizine",
+   "category": "allergy",
+   "nameEn": "Cetirizine (Zyrtec)",
+   "nameAr": "سيتيريزين",
+   "aliases": [
+    "zyrtec",
+    "سيتيريزين"
+   ],
+   "ddiKeys": [
+    "antihistamine"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "cet_5_5",
+     "label": "شراب 5 ملغ / 5 مل",
+     "mg": 5,
+     "ml": 5
+    },
+    {
+     "id": "cet_10_1",
+     "label": "نقط 10 ملغ / 1 مل",
+     "mg": 10,
+     "ml": 1,
+     "isDrops": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "cet_allergy",
+     "label": "حساسية الأنف والشرى",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً مساءً",
+     "durationText": "حسب الأعراض",
+     "formulaText": "حسب العمر والوزن",
+     "sourceText": "FDA / Medscape",
+     "notes": "قد يسبب نعاساً خفيفاً.",
+     "ageSteps": [
+      {
+       "underMonths": 24,
+       "mg": 2.5
+      },
+      {
+       "underMonths": 144,
+       "mg": 5,
+       "mgUnder15kg": 2.5
+      },
+      {
+       "mg": 10
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حساسية للمادة"
+   ],
+   "interactions": [
+    "مثبطات الجهاز العصبي المركزي"
+   ]
+  },
+  {
+   "id": "loratadine",
+   "category": "allergy",
+   "nameEn": "Loratadine (Clarityne)",
+   "nameAr": "لوراتادين",
+   "aliases": [
+    "clarityne",
+    "لوراتادين"
+   ],
+   "ddiKeys": [
+    "antihistamine"
+   ],
+   "minAgeMonths": 24,
+   "formulations": [
+    {
+     "id": "lor_5_5",
+     "label": "شراب 5 ملغ / 5 مل",
+     "mg": 5,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "lor_allergy",
+     "label": "حساسية الأنف والجلد",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً",
+     "durationText": "حسب الأعراض",
+     "formulaText": "5 ملغ (<6 سنوات) / 10 ملغ (≥6 سنوات)",
+     "sourceText": "Medscape",
+     "notes": "لا يسبب النعاس غالباً.",
+     "ageSteps": [
+      {
+       "underMonths": 72,
+       "mg": 5
+      },
+      {
+       "mg": 10
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "دون سنتين"
+   ],
+   "interactions": [
+    "مثبطات CYP3A4"
+   ]
+  },
+  {
+   "id": "montelukast",
+   "category": "allergy",
+   "nameEn": "Montelukast (Singulair)",
+   "nameAr": "مونتيلوكاست",
+   "aliases": [
+    "singulair",
+    "مونتيلوكاست"
+   ],
+   "ddiKeys": [
+    "leukotriene"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "mont_4",
+     "label": "مضغ/حبيبات 4 ملغ",
+     "mg": 4,
+     "ml": 1,
+     "unitName": "جرعة"
+    },
+    {
+     "id": "mont_5",
+     "label": "مضغ 5 ملغ",
+     "mg": 5,
+     "ml": 1,
+     "unitName": "قرص"
+    },
+    {
+     "id": "mont_10",
+     "label": "أقراص 10 ملغ (≥15 سنة)",
+     "mg": 10,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "mont_allergy",
+     "label": "حساسية / وقاية من الربو",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً مساءً",
+     "durationText": "حسب الخطة العلاجية",
+     "formulaText": "6 أشهر–5 سنوات: 4 ملغ • 6–14 سنة: 5 ملغ • ≥15 سنة: 10 ملغ",
+     "sourceText": "GINA",
+     "notes": "يُعطى مساءً.",
+     "ageSteps": [
+      {
+       "underMonths": 72,
+       "mg": 4
+      },
+      {
+       "underMonths": 180,
+       "mg": 5
+      },
+      {
+       "mg": 10
+      }
+     ],
+     "exactStrength": true
+    }
+   ],
+   "contraindications": [
+    "حساسية للمادة"
+   ],
+   "interactions": [
+    "Phenobarbital / Rifampicin"
+   ]
+  },
+  {
+   "id": "desloratadine",
+   "category": "allergy",
+   "nameEn": "Desloratadine (Aerius / Desloratadine)",
+   "nameAr": "ديسلوراتادين (مضاد هستامين للحساسية)",
+   "aliases": [
+    "desloratadine",
+    "desloratedine",
+    "aerius",
+    "ديسلوراتادين",
+    "ايروس"
+   ],
+   "ddiKeys": [
+    "antihistamine"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "des_2_5_5",
+     "label": "شراب 2.5 ملغ / 5 مل",
+     "mg": 2.5,
+     "ml": 5
+    },
+    {
+     "id": "des_5_tab",
+     "label": "أقراص 5 ملغ",
+     "mg": 5,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "des_mild_allergy",
+     "label": "Mild Allergic Rhinitis / Urticaria (حساسية أنف أو شرى خفيفة)",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة واحدة يومياً مع أو بدون طعام",
+     "durationText": "حسب الأعراض",
+     "formulaText": "6-11m: 1mg • 1-5y: 1.25mg • 6-11y: 2.5mg • ≥12y: 5mg",
+     "sourceText": "FDA / Medscape",
+     "notes": "لا يسبب النعاس غالباً؛ تُراجع الجرعة في القصور الكلوي أو الكبدي.",
+     "ageSteps": [
+      {
+       "underMonths": 12,
+       "mg": 1
+      },
+      {
+       "underMonths": 72,
+       "mg": 1.25
+      },
+      {
+       "underMonths": 144,
+       "mg": 2.5
+      },
+      {
+       "mg": 5
+      }
+     ]
+    },
+    {
+     "id": "des_mod_sev_allergy",
+     "label": "Moderate-to-Severe Allergic Rhinitis / Urticaria (حساسية أنف أو شرى متوسطة إلى شديدة)",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة واحدة يومياً مع أو بدون طعام",
+     "durationText": "حتى تحسن الأعراض",
+     "formulaText": "6-11m: 1mg • 1-5y: 1.25mg • 6-11y: 2.5mg • ≥12y: 5mg",
+     "sourceText": "FDA / Medscape",
+     "notes": "يمكن دمجه مؤقتاً مع بخاخ أنفي ستيرويدي حسب التقييم.",
+     "ageSteps": [
+      {
+       "underMonths": 12,
+       "mg": 1
+      },
+      {
+       "underMonths": 72,
+       "mg": 1.25
+      },
+      {
+       "underMonths": 144,
+       "mg": 2.5
+      },
+      {
+       "mg": 5
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حساسية للوراتادين أو ديسلوراتادين"
+   ],
+   "interactions": [
+    "مثبطات CYP3A4 / P-gp (مراقبة سريرية)"
+   ]
+  },
+  {
+   "id": "albendazole",
+   "category": "anthelmintic",
+   "nameEn": "Albendazole",
+   "nameAr": "ألبيندازول (مضاد للديدان)",
+   "aliases": [
+    "albendazole",
+    "zendel",
+    "ألبيندازول",
+    "ديدان",
+    "طفيليات"
+   ],
+   "ddiKeys": [],
+   "minAgeMonths": 24,
+   "formulations": [
+    {
+     "id": "alb_200_5",
+     "label": "شراب 200 ملغ / 5 مل",
+     "mg": 200,
+     "ml": 5
+    },
+    {
+     "id": "alb_400_10",
+     "label": "شراب 400 ملغ / 10 مل",
+     "mg": 400,
+     "ml": 10
+    },
+    {
+     "id": "alb_400_tab",
+     "label": "أقراص 400 ملغ",
+     "mg": 400,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "alb_pinworm",
+     "label": "Pinworm / Enterobiasis (الديدان الدبوسية)",
+     "doseMgPerKgPerDose": null,
+     "fixedMg": 400,
+     "dosesPerDay": 1,
+     "frequencyText": "جرعة واحدة (تُكرر بعد أسبوعين)",
+     "durationText": "جرعة واحدة + إعادة بعد 14 يوماً",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 400,
+     "formulaText": "400 ملغ جرعة واحدة (1–2 سنة: 200 ملغ حسب البروتوكول)",
+     "sourceText": "WHO / CDC / BNF for Children",
+     "notes": "يُفضّل علاج المخالطين؛ راجع الحد العمري في النشرة المحلية."
+    },
+    {
+     "id": "alb_asc_hook",
+     "label": "Ascariasis / Hookworm (الإسكارس والشصية)",
+     "doseMgPerKgPerDose": null,
+     "fixedMg": 400,
+     "dosesPerDay": 1,
+     "frequencyText": "جرعة واحدة مرة واحدة",
+     "durationText": "يوم واحد (قد يُمدد حسب البروتوكول)",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 400,
+     "formulaText": "400 ملغ جرعة واحدة",
+     "sourceText": "WHO / CDC",
+     "notes": "يُؤخذ مع وجبة دهنية لتحسين الامتصاص؛ راجع الطبيب عند استمرار الأعراض."
+    },
+    {
+     "id": "alb_trichuris",
+     "label": "Trichuriasis (الدودة السوطية)",
+     "doseMgPerKgPerDose": null,
+     "fixedMg": 400,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً لمدة 3 أيام",
+     "durationText": "3 أيام متتالية",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 400,
+     "formulaText": "400 ملغ مرة يومياً لمدة 3 أيام",
+     "sourceText": "WHO / CDC",
+     "notes": "يُؤخذ مع الطعام؛ يُنصح بمراجعة الطبيب في العدوى الشديدة أو المختلطة."
+    },
+    {
+     "id": "alb_strongyloides",
+     "label": "Strongyloidiasis (الأسطوانيات البرازية)",
+     "doseMgPerKgPerDose": null,
+     "fixedMg": 400,
+     "dosesPerDay": 2,
+     "frequencyText": "مرتين يومياً (كل 12 ساعة) لمدة 7 أيام",
+     "durationText": "7 أيام (يُراجع حسب البروتوكول)",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 800,
+     "formulaText": "400 ملغ مرتين يومياً لمدة 7 أيام",
+     "sourceText": "CDC / Specialist Guidance",
+     "notes": "تُراجع بدائل العلاج حسب الحالة المناعية وبإشراف مختص."
+    }
+   ],
+   "contraindications": [
+    "الحمل أو احتمال وجود حمل",
+    "فرط الحساسية تجاه بنزيميدازول (Benzimidazoles)"
+   ],
+   "interactions": [
+    "قد تتأثر المستويات مع مضادات الصرع المحفزة للإنزيمات أو ديكساميثازون"
+   ]
+  },
+  {
+   "id": "mebendazole",
+   "category": "anthelmintic",
+   "nameEn": "Mebendazole",
+   "nameAr": "ميبيندازول (مضاد للديدان)",
+   "aliases": [
+    "mebendazole",
+    "vermox",
+    "ميبيندازول",
+    "فيرموكس",
+    "ديدان"
+   ],
+   "ddiKeys": [],
+   "minAgeMonths": 24,
+   "formulations": [
+    {
+     "id": "meb_100_5",
+     "label": "شراب 100 ملغ / 5 مل",
+     "mg": 100,
+     "ml": 5
+    },
+    {
+     "id": "meb_100_tab",
+     "label": "أقراص 100 ملغ",
+     "mg": 100,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "meb_pinworm",
+     "label": "Pinworm / Enterobiasis (الديدان الدبوسية)",
+     "doseMgPerKgPerDose": null,
+     "fixedMg": 100,
+     "dosesPerDay": 1,
+     "frequencyText": "جرعة واحدة (تُكرر بعد أسبوعين)",
+     "durationText": "جرعة واحدة + إعادة بعد 14 يوماً",
+     "maxSingleDoseMg": 100,
+     "maxDailyDoseMg": 100,
+     "formulaText": "100 ملغ جرعة واحدة (تُكرر بعد أسبوعين)",
+     "sourceText": "BNF for Children / CDC",
+     "notes": "تُحسب الكمية بالمل حسب التركيز المختار؛ يُفضّل علاج المخالطين."
+    },
+    {
+     "id": "meb_gi_worms",
+     "label": "Ascariasis / Hookworm / Trichuriasis (الإسكارس والشصية والسوطية)",
+     "doseMgPerKgPerDose": null,
+     "fixedMg": 100,
+     "dosesPerDay": 2,
+     "frequencyText": "مرتين يومياً (كل 12 ساعة) لمدة 3 أيام",
+     "durationText": "3 أيام متتالية",
+     "maxSingleDoseMg": 100,
+     "maxDailyDoseMg": 200,
+     "formulaText": "100 ملغ مرتين يومياً لمدة 3 أيام",
+     "sourceText": "WHO / BNF for Children / CDC",
+     "notes": "لا يُشترط تكرار الكورس روتينياً بعد أسبوع؛ يُعاد التقييم بعد 2–3 أسابيع عند اللزوم."
+    }
+   ],
+   "contraindications": [
+    "الحمل (خاصة الثلث الأول)",
+    "فرط الحساسية تجاه ميبيندازول"
+   ],
+   "interactions": [
+    "قد يقلل الكاربامازيبين أو الفينيتوين من تركيزه البلازمي",
+    "الاستخدام المتزامن مع جرعات عالية من ميترونيدازول يتطلب حذراً"
+   ]
+  },
+  {
+   "id": "pulmicort_budesonide",
+   "category": "other",
+   "nameEn": "Pulmicort (Budesonide Inhalation)",
+   "nameAr": "بالميكورت (بوديزونيد — بخاخ / تبخير)",
+   "aliases": [
+    "budesonide",
+    "budenesinoide",
+    "pulmicort",
+    "بالميكورت",
+    "بوديزونيد"
+   ],
+   "ddiKeys": [
+    "steroid_inhaled"
+   ],
+   "formulations": [
+    {
+     "id": "pulm_resp_025",
+     "label": "أمبولات تبخير 0.25 ملغ / 2 مل (Respules)",
+     "mg": 0.25,
+     "ml": 2,
+     "isAdultReference": true
+    },
+    {
+     "id": "pulm_resp_05",
+     "label": "أمبولات تبخير 0.5 ملغ / 2 مل (Respules)",
+     "mg": 0.5,
+     "ml": 2,
+     "isAdultReference": true
+    },
+    {
+     "id": "pulm_flex_90",
+     "label": "بخاخ بودرة جافة 90 ميكروغرام/بخة (Flexhaler)",
+     "mg": 0.09,
+     "ml": 1,
+     "isAdultReference": true
+    },
+    {
+     "id": "pulm_flex_180",
+     "label": "بخاخ بودرة جافة 180 ميكروغرام/بخة (Flexhaler)",
+     "mg": 0.18,
+     "ml": 1,
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "pulm_asthma_ctrl",
+     "label": "الوقاية والتحكم في الربو (ليس لنوبة حادة)",
+     "isAdultReference": true,
+     "dosesPerDay": 2,
+     "frequencyText": "Respules: 0.25-1 ملغ/يوم • Flexhaler: 180-360 mcg مرتين يومياً",
+     "durationText": "مستمر حسب الخطة",
+     "formulaText": "مرجع استنشاقي",
+     "sourceText": "GINA",
+     "notes": "يُشطف الفم بالماء ويُبصق بعد الاستخدام، ويُغسل الوجه بعد التبخير."
+    },
+    {
+     "id": "pulm_croup",
+     "label": "الخناق الحنجري للأطفال (حسب البروتوكول)",
+     "isAdultReference": true,
+     "dosesPerDay": 1,
+     "frequencyText": "تبخير بإشراف الطبيب",
+     "durationText": "حسب التقييم",
+     "formulaText": "مرجع استنشاقي",
+     "sourceText": "AAP",
+     "notes": "متابعة التنفس."
+    }
+   ],
+   "contraindications": [
+    "حساسية لبوديزونيد أو بروتين الحليب",
+    "علاج نوبة ربو حادة كدواء وحيد"
+   ],
+   "interactions": [
+    "Ketoconazole ومثبطات CYP3A4 القوية",
+    "كورتيكوستيرويدات أخرى"
+   ]
+  },
+  {
+   "id": "prednisolone",
+   "category": "other",
+   "nameEn": "Prednisolone",
+   "nameAr": "بريدنيزولون",
+   "aliases": [
+    "بريدنيزولون"
+   ],
+   "ddiKeys": [
+    "steroid"
+   ],
+   "formulations": [
+    {
+     "id": "pred_5_5",
+     "label": "شراب 5 ملغ / 5 مل",
+     "mg": 5,
+     "ml": 5
+    },
+    {
+     "id": "pred_15_5",
+     "label": "شراب 15 ملغ / 5 مل",
+     "mg": 15,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "pred_mild",
+     "label": "Mild-to-Moderate Wheezing / Bronchospasm (أزيز خفيف إلى متوسط)",
+     "doseMgPerKgPerDay": 1,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة صباحاً مع الطعام",
+     "durationText": "3 أيام",
+     "maxSingleDoseMg": 40,
+     "maxDailyDoseMg": 40,
+     "formulaText": "1 ملغ/كغ/يوم",
+     "sourceText": "GINA",
+     "notes": "يُعطى مع الطعام."
+    },
+    {
+     "id": "pred_sev",
+     "label": "Moderate-to-Severe Asthma Exacerbation (نوبة ربو متوسطة إلى شديدة)",
+     "doseMgPerKgPerDay": 2,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة صباحاً مع الطعام (أو مقسمة)",
+     "durationText": "3 - 5 أيام",
+     "maxSingleDoseMg": 60,
+     "maxDailyDoseMg": 60,
+     "formulaText": "1 - 2 ملغ/كغ/يوم (حد أقصى 60 ملغ)",
+     "sourceText": "GINA",
+     "notes": "تقييم الأكسجة والاستجابة الفورية."
+    }
+   ],
+   "contraindications": [
+    "عدوى فطرية جهازية غير معالجة"
+   ],
+   "interactions": [
+    "NSAIDs",
+    "لقاحات حية"
+   ]
+  },
+  {
+   "id": "dexamethasone",
+   "category": "other",
+   "nameEn": "Dexamethasone",
+   "nameAr": "ديكساميثازون",
+   "aliases": [
+    "ديكساميثازون",
+    "أوراديكسون",
+    "oradexon"
+   ],
+   "ddiKeys": [
+    "steroid"
+   ],
+   "formulations": [
+    {
+     "id": "dex_0_5_5",
+     "label": "شراب 0.5 ملغ / 5 مل",
+     "mg": 0.5,
+     "ml": 5
+    },
+    {
+     "id": "dex_2_5",
+     "label": "محلول 2 ملغ / 5 مل",
+     "mg": 2,
+     "ml": 5
+    },
+    {
+     "id": "dex_4_1",
+     "label": "أمبول 4 ملغ / 1 مل",
+     "mg": 4,
+     "ml": 1
+    },
+    {
+     "id": "dex_005_1",
+     "label": "تركيز 0.05 ملغ / 1 مل",
+     "mg": 0.05,
+     "ml": 1
+    }
+   ],
+   "indications": [
+    {
+     "id": "dex_croup",
+     "label": "الخناق الحنجري (Croup)",
+     "doseMgPerKgPerDose": 0.6,
+     "dosesPerDay": 1,
+     "frequencyText": "جرعة واحدة",
+     "durationText": "يوم واحد",
+     "maxSingleDoseMg": 16,
+     "maxDailyDoseMg": 16,
+     "formulaText": "0.6 ملغ/كغ جرعة واحدة",
+     "sourceText": "AAP",
+     "notes": "الخيار الأول في الخناق الحنجري.",
+     "excludeForms": [
+      "dex_005_1",
+      "dex_0_5_5"
+     ]
+    },
+    {
+     "id": "dex_local_3d",
+     "label": "بروتوكول محلي: كحة / التهاب بسيط (تركيز 0.05 فقط)",
+     "dosesPerDay": 3,
+     "durationDays": 3,
+     "frequencyText": "3 مرات يومياً (كل 8 ساعات)",
+     "durationText": "3 أيام",
+     "formulaText": "الوزن ÷ 3 = مل لكل جرعة، كل 8 ساعات (تركيز 0.05 ملغ/مل)",
+     "sourceText": "بروتوكول محلي",
+     "notes": "ليس علاجاً روتينياً للسعال؛ يُستعمل بتقييم الطبيب وبعد معرفة سبب الكحة.",
+     "doseMgPerKgPerDose": 0.016666666666666666,
+     "onlyForm": "dex_005_1"
+    }
+   ],
+   "contraindications": [
+    "عدوى فطرية جهازية غير معالجة"
+   ],
+   "interactions": [
+    "NSAIDs",
+    "Phenytoin"
+   ]
+  },
+  {
+   "id": "salbutamol",
+   "category": "other",
+   "nameEn": "Salbutamol (Ventolin /",
+   "nameAr": "سالبوتامول",
+   "aliases": [
+    "ventolin",
+    "فنتولين",
+    "سالبوتامول"
+   ],
+   "ddiKeys": [
+    "beta_agonist"
+   ],
+   "formulations": [
+    {
+     "id": "sal_2_5",
+     "label": "شراب 2 ملغ / 5 مل",
+     "mg": 2,
+     "ml": 5
+    },
+    {
+     "id": "sal_5_1",
+     "label": "محلول تبخير 5 ملغ / 1 مل",
+     "mg": 5,
+     "ml": 1
+    }
+   ],
+   "indications": [
+    {
+     "id": "sal_mild",
+     "label": "Mild Bronchospasm — Nebulization (تشنج قصبي خفيف)",
+     "doseMgPerKgPerDose": 0.1,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 6 ساعات عند اللزوم",
+     "durationText": "حسب التقييم",
+     "maxSingleDoseMg": 2.5,
+     "maxDailyDoseMg": 10,
+     "formulaText": "0.1 - 0.15 ملغ/كغ/جلسة",
+     "sourceText": "GINA",
+     "notes": "راقب النبض والرعشة."
+    },
+    {
+     "id": "sal_sev",
+     "label": "Moderate-to-Severe Asthma Exacerbation (نوبة ربو متوسطة إلى شديدة) (تبخير متكرر)",
+     "doseMgPerKgPerDose": 0.15,
+     "dosesPerDay": 4,
+     "frequencyText": "كل 4 ساعات (أو حسب الطوارئ)",
+     "durationText": "إسعافي / متابعة",
+     "maxSingleDoseMg": 5,
+     "maxDailyDoseMg": 20,
+     "formulaText": "0.15 ملغ/كغ/جلسة",
+     "sourceText": "GINA",
+     "notes": "يُدمج مع الكورتيزون الجهازي في النوبات الشديدة."
+    }
+   ],
+   "contraindications": [
+    "حساسية للمادة"
+   ],
+   "interactions": [
+    "Beta-blockers"
+   ]
+  },
+  {
+   "id": "esomeprazole_nexium",
+   "category": "gi",
+   "nameEn": "Esomeprazole (Nexium /",
+   "nameAr": "إيزوميبرازول — نيكسيوم (مثبط مضخة البروتون)",
+   "aliases": [
+    "esinoprazole",
+    "esomeprazole",
+    "nexium",
+    "إيزوميبرازول",
+    "نيكسيوم"
+   ],
+   "ddiKeys": [
+    "ppi_cyp2c19"
+   ],
+   "formulations": [
+    {
+     "id": "eso_20",
+     "label": "كبسولة / قرص 20 ملغ",
+     "mg": 20,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    },
+    {
+     "id": "eso_40",
+     "label": "كبسولة / قرص 40 ملغ",
+     "mg": 40,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    },
+    {
+     "id": "eso_iv_40",
+     "label": "فيال وريدي 40 ملغ",
+     "mg": 40,
+     "ml": 1,
+     "unitName": "فيال",
+     "isAdultReference": true
+    },
+    {
+     "id": "eso_10_pkt",
+     "label": "أكياس معلق أطفال 10 ملغ",
+     "mg": 10,
+     "ml": 1,
+     "unitName": "كيس",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "eso_gerd",
+     "label": "ارتجاع المريء (GERD) وحموضة المعدة",
+     "isAdultReference": true,
+     "dosesPerDay": 1,
+     "frequencyText": "20 - 40 ملغ مرة صباحاً قبل الإفطار",
+     "durationText": "4 - 8 أسابيع",
+     "formulaText": "مرجع بالغين / أطفال ≥1 سنة (10 ملغ)",
+     "sourceText": "ACG / Medscape",
+     "notes": "لا يُسحق أو يُمضغ."
+    },
+    {
+     "id": "eso_hpylori",
+     "label": "استئصال جرثومة المعدة (H. pylori)",
+     "isAdultReference": true,
+     "dosesPerDay": 2,
+     "frequencyText": "40 ملغ مرتين يومياً ضمن العلاج الثلاثي/الرباعي",
+     "durationText": "10 - 14 يوماً",
+     "formulaText": "بروتوكول استئصال",
+     "sourceText": "ACG",
+     "notes": "يُدمج مع مضادات حيوية."
+    }
+   ],
+   "contraindications": [
+    "حساسية إيزوميبرازول أو بنزيميدازولات",
+    "مع Rilpivirine"
+   ],
+   "interactions": [
+    "Clopidogrel (يُضعف فعاليته)",
+    "Methotrexate بجرعات عالية",
+    "Warfarin / Digoxin"
+   ]
+  },
+  {
+   "id": "omeprazole",
+   "category": "gi",
+   "nameEn": "Omeprazole (Losec /",
+   "nameAr": "أوميبرازول",
+   "aliases": [
+    "losec",
+    "أوميبرازول"
+   ],
+   "ddiKeys": [
+    "ppi"
+   ],
+   "formulations": [
+    {
+     "id": "ome_10",
+     "label": "كبسولة 10 ملغ",
+     "mg": 10,
+     "ml": 1,
+     "unitName": "كبسولة"
+    },
+    {
+     "id": "ome_20",
+     "label": "كبسولة 20 ملغ",
+     "mg": 20,
+     "ml": 1,
+     "unitName": "كبسولة"
+    }
+   ],
+   "indications": [
+    {
+     "id": "ome_gerd",
+     "label": "ارتجاع مريئي / التهاب معدة",
+     "doseMgPerKgPerDay": 1,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة صباحاً قبل الإفطار",
+     "durationText": "2 - 4 أسابيع",
+     "maxSingleDoseMg": 40,
+     "maxDailyDoseMg": 40,
+     "formulaText": "0.7 - 1.5 ملغ/كغ/يوم",
+     "sourceText": "Medscape",
+     "notes": "لا تُسحق الحبيبات."
+    }
+   ],
+   "contraindications": [
+    "مع Rilpivirine"
+   ],
+   "interactions": [
+    "Clopidogrel"
+   ]
+  },
+  {
+   "id": "ondansetron",
+   "category": "gi",
+   "nameEn": "Ondansetron (Zofran)",
+   "nameAr": "أوندانسيترون",
+   "aliases": [
+    "zofran",
+    "أوندانسيترون"
+   ],
+   "ddiKeys": [
+    "qt_prolonging"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "ond_4_5",
+     "label": "شراب 4 ملغ / 5 مل",
+     "mg": 4,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "ond_emesis",
+     "label": "القيء الحاد",
+     "doseMgPerKgPerDose": 0.15,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات عند اللزوم",
+     "durationText": "1 - 2 يوم",
+     "maxSingleDoseMg": 8,
+     "maxDailyDoseMg": 16,
+     "formulaText": "0.15 ملغ/كغ/جرعة",
+     "sourceText": "AAP",
+     "notes": "لا يغني عن ORS."
+    }
+   ],
+   "contraindications": [
+    "إطالة QT الخلقية"
+   ],
+   "interactions": [
+    "أدوية إطالة QT"
+   ]
+  },
+  {
+   "id": "hyoscine_butylbromide",
+   "category": "gi",
+   "nameEn": "Hyoscine Butylbromide (Buscopan)",
+   "nameAr": "هيوسين بيوتيل بروميد — باسكوبان (مضاد للتقلصات)",
+   "aliases": [
+    "hyoscine",
+    "buscopan",
+    "scopolamine",
+    "باسكوبان",
+    "هيوسين",
+    "تقلصات"
+   ],
+   "ddiKeys": [
+    "anticholinergic"
+   ],
+   "minAgeMonths": 72,
+   "formulations": [
+    {
+     "id": "bus_5_5",
+     "label": "شراب 5 ملغ / 5 مل",
+     "mg": 5,
+     "ml": 5
+    },
+    {
+     "id": "bus_10_tab",
+     "label": "أقراص 10 ملغ",
+     "mg": 10,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "bus_gi_spasm",
+     "label": "GI Colic / Spasm (تقلصات ومغص معوي)",
+     "doseMgPerKgPerDose": 0.5,
+     "dosesPerDay": 3,
+     "frequencyText": "كل 8 ساعات (حتى 3 - 5 مرات حسب البروتوكول)",
+     "durationText": "1 - 3 أيام (عند اللزوم)",
+     "maxSingleDoseMg": 20,
+     "maxDailyDoseMg": 60,
+     "formulaText": "حتى 0.5 ملغ/كغ/جرعة (يُراجع حسب العمر والبروتوكول)",
+     "sourceText": "BNF for Children / SmPC",
+     "notes": "يُفضّل التحقق من العمر المعتمد محلياً قبل الصرف؛ قد يسبب جفاف الفم أو إمساكاً."
+    }
+   ],
+   "contraindications": [
+    "الوهن العضلي الوبيل (Myasthenia gravis)",
+    "تضخم القولون السام أو الانسداد المعوي الميكانيكي",
+    "الجلوكوما ضيقة الزاوية غير المعالجة"
+   ],
+   "interactions": [
+    "مضادات الكولين الأخرى ومضادات الهيستامين التقليدية",
+    "مضادات الاكتئاب ثلاثية الحلقات (TCAs)",
+    "قد يقلل تأثير الميتوكلوبراميد على حركة المعدة"
+   ]
+  },
+  {
+   "id": "domperidone",
+   "category": "gi",
+   "nameEn": "Domperidone (Motilium /",
+   "nameAr": "دومبيريدون",
+   "aliases": [
+    "motilium",
+    "موتيليوم",
+    "دومبيريدون"
+   ],
+   "ddiKeys": [
+    "qt_prolonging"
+   ],
+   "formulations": [
+    {
+     "id": "dom_5_5",
+     "label": "معلق 5 ملغ / 5 مل",
+     "mg": 5,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "dom_nausea",
+     "label": "غثيان / قيء قصير المدى",
+     "doseMgPerKgPerDose": 0.25,
+     "dosesPerDay": 3,
+     "frequencyText": "قبل الأكل بـ 15 - 30 دقيقة",
+     "durationText": "حتى 7 أيام",
+     "maxSingleDoseMg": 10,
+     "maxDailyDoseMg": 30,
+     "formulaText": "0.25 ملغ/كغ/جرعة",
+     "sourceText": "EMA",
+     "notes": "تُراجع قيود العمر والـ ECG."
+    }
+   ],
+   "contraindications": [
+    "إطالة QT",
+    "قصور كبدي متوسط/شديد"
+   ],
+   "interactions": [
+    "أدوية إطالة QT"
+   ]
+  },
+  {
+   "id": "vit_d3",
+   "category": "vitamins",
+   "nameEn": "Vitamin D3",
+   "nameAr": "فيتامين د3",
+   "aliases": [
+    "vitamin d",
+    "vit d",
+    "فيتامين د"
+   ],
+   "ddiKeys": [
+    "vit_d"
+   ],
+   "formulations": [
+    {
+     "id": "vd_2800_1",
+     "label": "نقط 2800 IU / 1 مل",
+     "mg": 2800,
+     "ml": 1,
+     "isDrops": true,
+     "unitName": "IU"
+    }
+   ],
+   "indications": [
+    {
+     "id": "vd_proph",
+     "label": "وقاية يومية قياسية",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً",
+     "durationText": "مستمر حسب الإرشاد",
+     "formulaText": "400 IU/يوم للوقاية",
+     "sourceText": "AAP",
+     "notes": "الجرعات العلاجية تُحدد بالتحليل.",
+     "fixedMg": 400
+    }
+   ],
+   "contraindications": [
+    "فرط كالسيوم الدم"
+   ],
+   "interactions": [
+    "Thiazides",
+    "Digoxin"
+   ]
+  },
+  {
+   "id": "iron_elem",
+   "category": "vitamins",
+   "nameEn": "Elemental Iron",
+   "nameAr": "الحديد العنصري",
+   "aliases": [
+    "iron",
+    "حديد"
+   ],
+   "ddiKeys": [
+    "iron"
+   ],
+   "formulations": [
+    {
+     "id": "fe_50_5",
+     "label": "شراب 50 ملغ / 5 مل",
+     "mg": 50,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "fe_def",
+     "label": "علاج نقص الحديد",
+     "doseMgPerKgPerDay": 4,
+     "dosesPerDay": 2,
+     "frequencyText": "مرة أو مرتين يومياً",
+     "durationText": "3 أشهر",
+     "maxSingleDoseMg": 100,
+     "maxDailyDoseMg": 200,
+     "formulaText": "3 - 6 ملغ/كغ/يوم",
+     "sourceText": "AAP",
+     "notes": "يُفصل عن الحليب والكالسيوم."
+    }
+   ],
+   "contraindications": [
+    "ترسب الأصبغة الدموية"
+   ],
+   "interactions": [
+    "Levothyroxine",
+    "Quinolones",
+    "Calcium"
+   ]
+  },
+  {
+   "id": "zinc",
+   "category": "vitamins",
+   "nameEn": "Zinc",
+   "nameAr": "الزنك",
+   "aliases": [
+    "zinc",
+    "زنك"
+   ],
+   "ddiKeys": [
+    "zinc",
+    "polyvalent_blocker"
+   ],
+   "formulations": [
+    {
+     "id": "zn_20_5",
+     "label": "شراب 20 ملغ / 5 مل",
+     "mg": 20,
+     "ml": 5
+    }
+   ],
+   "indications": [
+    {
+     "id": "zn_diarrhea",
+     "label": "إسهال الأطفال الحاد",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً",
+     "durationText": "10 - 14 يوماً",
+     "formulaText": "<6 أشهر: 10 ملغ • ≥6 أشهر: 20 ملغ",
+     "sourceText": "WHO",
+     "notes": "مع ORS.",
+     "ageSteps": [
+      {
+       "underMonths": 6,
+       "mg": 10
+      },
+      {
+       "mg": 20
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حساسية الزنك"
+   ],
+   "interactions": [
+    "Quinolones",
+    "Iron"
+   ]
+  },
+  {
+   "id": "folic_acid",
+   "category": "vitamins",
+   "nameEn": "Folic Acid — Adult Reference",
+   "nameAr": "حمض الفوليك (مرجع بالغين)",
+   "aliases": [
+    "folic",
+    "فوليك"
+   ],
+   "ddiKeys": [
+    "folate"
+   ],
+   "formulations": [
+    {
+     "id": "fol_5",
+     "label": "أقراص 5 ملغ",
+     "mg": 5,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "fol_def",
+     "label": "مرجع بالغين",
+     "isAdultReference": true,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً (أو حسب التحليل)",
+     "durationText": "حسب الطبيب",
+     "formulaText": "مرجع بالغين",
+     "sourceText": "NIH",
+     "notes": "استبعد نقص B12."
+    }
+   ],
+   "contraindications": [
+    "فقر دم خبيث غير مشخّص"
+   ],
+   "interactions": [
+    "Methotrexate"
+   ]
+  },
+  {
+   "id": "vit_b12",
+   "category": "vitamins",
+   "nameEn": "Vitamin B12 — Adult Reference",
+   "nameAr": "فيتامين ب12 (مرجع بالغين)",
+   "aliases": [
+    "b12",
+    "ب12"
+   ],
+   "ddiKeys": [
+    "b12"
+   ],
+   "formulations": [
+    {
+     "id": "b12_1000",
+     "label": "أقراص 1000 ميكروغرام",
+     "mg": 1,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "b12_def",
+     "label": "مرجع بالغين",
+     "isAdultReference": true,
+     "dosesPerDay": 1,
+     "frequencyText": "1000 ميكروغرام يومياً أو حسب البروتوكول",
+     "durationText": "حسب المتابعة",
+     "formulaText": "مرجع بالغين",
+     "sourceText": "NIH",
+     "notes": "مراجعة مخبرية."
+    }
+   ],
+   "contraindications": [
+    "حساسية الكوبالامين"
+   ],
+   "interactions": [
+    "Metformin (طويل الأمد)"
+   ]
+  },
+  {
+   "id": "vit_b_complex",
+   "category": "vitamins",
+   "nameEn": "Vitamin B Complex — Adult Reference",
+   "nameAr": "مجموعة فيتامين ب المركب (مرجع بالغين)",
+   "aliases": [
+    "b complex",
+    "فيتامين ب"
+   ],
+   "ddiKeys": [
+    "b_complex"
+   ],
+   "formulations": [
+    {
+     "id": "bcomp_tab",
+     "label": "أقراص / شراب حسب التركيز",
+     "mg": 1,
+     "ml": 1,
+     "unitName": "جرعة"
+    }
+   ],
+   "indications": [
+    {
+     "id": "bcomp_sup",
+     "label": "دعم غذائي / عصبي",
+     "isAdultReference": true,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً",
+     "durationText": "حسب الإرشاد",
+     "formulaText": "مرجع بالغين",
+     "sourceText": "NIH",
+     "notes": "تجنب الجرعات العالية المزمنة من B6."
+    }
+   ],
+   "contraindications": [
+    "فرط الحساسية لأي من مكونات المجموعة"
+   ],
+   "interactions": [
+    "Levodopa",
+    "Phenytoin"
+   ]
+  },
+  {
+   "id": "vit_c",
+   "category": "vitamins",
+   "nameEn": "Vitamin C — Adult Reference",
+   "nameAr": "فيتامين ج (مرجع بالغين)",
+   "aliases": [
+    "vitamin c",
+    "فيتامين ج"
+   ],
+   "ddiKeys": [
+    "vit_c"
+   ],
+   "formulations": [
+    {
+     "id": "vitc_500",
+     "label": "أقراص 500 ملغ",
+     "mg": 500,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "vitc_sup",
+     "label": "مكمل مؤقت",
+     "isAdultReference": true,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة يومياً (حد أقصى 2000 ملغ/يوم)",
+     "durationText": "حسب الحاجة",
+     "formulaText": "مرجع بالغين",
+     "sourceText": "NIH",
+     "notes": "انتبه لحصوات الأوكسالات."
+    }
+   ],
+   "contraindications": [
+    "حصوات أكسالات الكالسيوم بجرعات عالية"
+   ],
+   "interactions": [
+    "الألمنيوم"
+   ]
+  },
+  {
+   "id": "cefixime",
+   "category": "antibiotic",
+   "nameEn": "Cefixime (Suprax)",
+   "nameAr": "سيفيكسيم (مضاد حيوي فموي)",
+   "aliases": [
+    "suprax",
+    "سيفيكسيم",
+    "سوبراكس"
+   ],
+   "ddiKeys": [
+    "cephalosporin"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "cfx_100_5",
+     "label": "معلق 100 ملغ / 5 مل",
+     "mg": 100,
+     "ml": 5
+    },
+    {
+     "id": "cfx_400_tab",
+     "label": "أقراص 400 ملغ",
+     "mg": 400,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "cfx_mild_uti",
+     "label": "Mild-to-Moderate UTI / Pharyngitis (خفيف إلى متوسط)",
+     "doseMgPerKgPerDay": 8,
+     "dosesPerDay": 1,
+     "frequencyText": "مرة واحدة يومياً",
+     "durationText": "5 - 7 أيام",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 400,
+     "formulaText": "8 ملغ/كغ/يوم",
+     "sourceText": "AAP / Medscape",
+     "notes": "يُعدّل في القصور الكلوي الشديد."
+    },
+    {
+     "id": "cfx_mod_otitis",
+     "label": "التهاب أذن وسطى / Moderate-to-Severe Infection (عدوى متوسطة إلى شديدة)",
+     "doseMgPerKgPerDay": 8,
+     "dosesPerDay": 2,
+     "frequencyText": "كل 12 ساعة",
+     "durationText": "7 - 10 أيام",
+     "maxSingleDoseMg": 400,
+     "maxDailyDoseMg": 400,
+     "formulaText": "8 ملغ/كغ/يوم مقسمة كل 12 ساعة",
+     "sourceText": "AAP / Medscape",
+     "notes": "تُفضل المتابعة السريرية في الحالات الشديدة."
+    }
+   ],
+   "contraindications": [
+    "حساسية السيفالوسبورينات"
+   ],
+   "interactions": [
+    "Carbamazepine",
+    "Warfarin"
+   ]
+  },
+  {
+   "id": "ors_rehydration",
+   "category": "gi",
+   "nameEn": "Oral Rehydration Salts (ORS)",
+   "nameAr": "محلول الإماهة الفموية (ORS)",
+   "aliases": [
+    "ors",
+    "إماهة",
+    "جفاف",
+    "إسهال"
+   ],
+   "ddiKeys": [
+    "electrolytes"
+   ],
+   "formulations": [
+    {
+     "id": "ors_pkt",
+     "label": "كيس يُحل في 200 - 1000 مل (حسب النشرة)",
+     "mg": 1,
+     "ml": 1,
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "ors_dehydration",
+     "label": "تعويض السوائل في الإسهال والقيء",
+     "isAdultReference": true,
+     "dosesPerDay": 4,
+     "frequencyText": "رشفات متكررة بعد كل تبرز أو قيء",
+     "durationText": "حتى تحسن الإماهة",
+     "formulaText": "حسب خطة WHO (A / B / C)",
+     "sourceText": "WHO / UNICEF",
+     "notes": "الركيزة الأساسية لعلاج الجفاف مع الزنك."
+    }
+   ],
+   "contraindications": [
+    "انسداد معوي أو قيء غير مسيطر عليه مطلقاً"
+   ],
+   "interactions": [
+    "تُراعى الشوارد مع مدرات البول أو مثبطات ACE"
+   ]
+  },
+  {
+   "id": "nystatin_oral",
+   "category": "gi",
+   "nameEn": "Nystatin Oral Suspension",
+   "nameAr": "نيستاتين (معلق فموي للفطريات)",
+   "aliases": [
+    "nystatin",
+    "mycostatin",
+    "نيستاتين",
+    "فطريات الفم"
+   ],
+   "ddiKeys": [
+    "antifungal_topical"
+   ],
+   "formulations": [
+    {
+     "id": "nys_100k_1",
+     "label": "معلق 100,000 وحدة / 1 مل",
+     "mg": 100000,
+     "ml": 1,
+     "unitName": "IU"
+    }
+   ],
+   "indications": [
+    {
+     "id": "nys_thrush",
+     "label": "القلاع الفموي (Oral Candidiasis)",
+     "dosesPerDay": 4,
+     "frequencyText": "4 مرات يومياً بعد الرضاعة/الأكل",
+     "durationText": "7 - 14 يوماً",
+     "formulaText": "رضع: 1 مل • أطفال/بالغين: 1-2 مل",
+     "sourceText": "IDSA / Medscape",
+     "notes": "يُوزع على جانبي الفم ويُتجنب البلع السريع للرضع.",
+     "ageSteps": [
+      {
+       "underMonths": 12,
+       "mg": 100000
+      },
+      {
+       "mg": 150000
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حساسية نيستاتين"
+   ],
+   "interactions": [
+    "تداخلات جهازية محدودة جداً"
+   ]
+  },
+  {
+   "id": "acyclovir_oral",
+   "category": "antibiotic",
+   "nameEn": "Acyclovir (Zovirax)",
+   "nameAr": "أسيكلوفير (مضاد فيروسات)",
+   "aliases": [
+    "acyclovir",
+    "zovirax",
+    "أسيكلوفير",
+    "هربس"
+   ],
+   "ddiKeys": [
+    "antiviral"
+   ],
+   "renalRule": {
+    "avoidBelow": 25,
+    "cautionBelow": 50,
+    "metric": "crcl"
+   },
+   "formulations": [
+    {
+     "id": "acy_200_5",
+     "label": "معلق 200 ملغ / 5 مل",
+     "mg": 200,
+     "ml": 5
+    },
+    {
+     "id": "acy_400_tab",
+     "label": "أقراص 400 ملغ",
+     "mg": 400,
+     "ml": 1,
+     "unitName": "قرص"
+    }
+   ],
+   "indications": [
+    {
+     "id": "acy_hsv",
+     "label": "عدوى الهربس / الحماق (حسب البروتوكول)",
+     "doseMgPerKgPerDay": 40,
+     "dosesPerDay": 4,
+     "frequencyText": "4 مرات يومياً",
+     "durationText": "5 - 7 أيام",
+     "maxSingleDoseMg": 800,
+     "maxDailyDoseMg": 3200,
+     "formulaText": "20 - 80 ملغ/كغ/يوم (حسب الاستطباب)",
+     "sourceText": "CDC / AAP",
+     "notes": "إماهة جيدة لحماية الكلى."
+    }
+   ],
+   "contraindications": [
+    "حساسية أسيكلوفير"
+   ],
+   "interactions": [
+    "Nephrotoxic agents",
+    "Probenecid"
+   ]
+  },
+  {
+   "id": "fexofenadine",
+   "category": "allergy",
+   "nameEn": "Fexofenadine (Telfast / Allegra)",
+   "nameAr": "فيكسوفينادين (مضاد هستامين غير منوم)",
+   "aliases": [
+    "fexofenadine",
+    "telfast",
+    "allegra",
+    "فيكسوفينادين",
+    "تلفاست"
+   ],
+   "ddiKeys": [
+    "antihistamine"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "fexo_30_5",
+     "label": "معلق 30 ملغ / 5 مل",
+     "mg": 30,
+     "ml": 5
+    },
+    {
+     "id": "fexo_120_tab",
+     "label": "أقراص 120 ملغ",
+     "mg": 120,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    },
+    {
+     "id": "fexo_180_tab",
+     "label": "أقراص 180 ملغ",
+     "mg": 180,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "fexo_allergy",
+     "label": "حساسية الأنف والشرى",
+     "dosesPerDay": 2,
+     "frequencyText": "أطفال: مرتين يومياً • بالغين: 120-180 ملغ مرة يومياً",
+     "durationText": "حسب الأعراض",
+     "formulaText": "6m-1y: 15mg مرتين • 2-11y: 30mg مرتين • ≥12y: 120-180mg",
+     "sourceText": "FDA / Medscape",
+     "notes": "يُفصل عن عصائر الفاكهة ومضادات الحموضة المحتوية على الألمنيوم/المغنيسيوم.",
+     "ageSteps": [
+      {
+       "underMonths": 24,
+       "mg": 15
+      },
+      {
+       "underMonths": 144,
+       "mg": 30
+      },
+      {
+       "mg": 120
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حساسية فيكسوفينادين"
+   ],
+   "interactions": [
+    "مضادات الحموضة (Al/Mg)",
+    "Erythromycin / Ketoconazole"
+   ]
+  },
+  {
+   "id": "levocetirizine",
+   "category": "allergy",
+   "nameEn": "Levocetirizine (Xyzal)",
+   "nameAr": "ليفوسيتيريزين (مضاد هستامين)",
+   "aliases": [
+    "levocetirizine",
+    "xyzal",
+    "ليفوسيتيريزين",
+    "كزال"
+   ],
+   "ddiKeys": [
+    "antihistamine"
+   ],
+   "minAgeMonths": 6,
+   "formulations": [
+    {
+     "id": "levo_2_5_5",
+     "label": "شراب 2.5 ملغ / 5 مل",
+     "mg": 2.5,
+     "ml": 5
+    },
+    {
+     "id": "levo_5_tab",
+     "label": "أقراص 5 ملغ",
+     "mg": 5,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "levo_allergy",
+     "label": "حساسية الأنف والشرى المزمنة",
+     "dosesPerDay": 1,
+     "frequencyText": "مرة واحدة يومياً مساءً",
+     "durationText": "حسب الأعراض",
+     "formulaText": "6m-5y: 1.25mg • 6-11y: 2.5mg • ≥12y: 5mg",
+     "sourceText": "FDA / Medscape",
+     "notes": "تُعدّل الجرعة في القصور الكلوي.",
+     "ageSteps": [
+      {
+       "underMonths": 72,
+       "mg": 1.25
+      },
+      {
+       "underMonths": 144,
+       "mg": 2.5
+      },
+      {
+       "mg": 5
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حساسية ليفوسيتيريزين أو سيتيريزين",
+    "قصور كلوي شديد بدون تعديل"
+   ],
+   "interactions": [
+    "مثبطات الجهاز العصبي المركزي",
+    "الكحول"
+   ]
+  },
+  {
+   "id": "chlorpheniramine",
+   "category": "allergy",
+   "nameEn": "Chlorpheniramine (Piriton / Allergex)",
+   "nameAr": "كلورفينيرامين (مضاد هستامين تقليدي)",
+   "aliases": [
+    "chlorpheniramine",
+    "piriton",
+    "كلورفينيرامين",
+    "بيريتون"
+   ],
+   "ddiKeys": [
+    "antihistamine"
+   ],
+   "minAgeMonths": 12,
+   "formulations": [
+    {
+     "id": "cpm_2_5",
+     "label": "شراب 2 ملغ / 5 مل",
+     "mg": 2,
+     "ml": 5
+    },
+    {
+     "id": "cpm_4_tab",
+     "label": "أقراص 4 ملغ",
+     "mg": 4,
+     "ml": 1,
+     "unitName": "قرص",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "cpm_allergy",
+     "label": "أعراض تحسسية قصيرة المدى",
+     "dosesPerDay": 3,
+     "frequencyText": "كل 6 - 8 ساعات (حد أقصى يومي حسب العمر)",
+     "durationText": "1 - 5 أيام",
+     "formulaText": "1-5y: 1mg • 6-11y: 2mg • ≥12y: 4mg",
+     "sourceText": "BNF / Medscape",
+     "notes": "يسبب نعاساً واضحاً؛ يُتجنب في الرضع.",
+     "ageSteps": [
+      {
+       "underMonths": 72,
+       "mg": 1
+      },
+      {
+       "underMonths": 144,
+       "mg": 2
+      },
+      {
+       "mg": 4
+      }
+     ]
+    }
+   ],
+   "contraindications": [
+    "حديثي الولادة والرضع",
+    "نوبة ربو حادة"
+   ],
+   "interactions": [
+    "مثبطات CNS",
+    "MAOIs",
+    "مضادات الكولين"
+   ]
+  },
+  {
+   "id": "nitrofurantoin",
+   "category": "antibiotic",
+   "nameEn": "Nitrofurantoin (Macrodantin / Furadantin)",
+   "nameAr": "نيتروفيورانتوين (التهاب المسالك البولية السفلى)",
+   "aliases": [
+    "nitrofurantoin",
+    "macrodantin",
+    "نيتروفيورانتوين"
+   ],
+   "ddiKeys": [
+    "urinary_antiseptic"
+   ],
+   "minAgeMonths": 1,
+   "formulations": [
+    {
+     "id": "nf_25_5",
+     "label": "معلق 25 ملغ / 5 مل",
+     "mg": 25,
+     "ml": 5
+    },
+    {
+     "id": "nf_100_cap",
+     "label": "كبسولة 100 ملغ",
+     "mg": 100,
+     "ml": 1,
+     "unitName": "كبسولة",
+     "isAdultReference": true
+    }
+   ],
+   "indications": [
+    {
+     "id": "nf_uti",
+     "label": "التهاب المثانة البولية غير المصحوب بحمى",
+     "doseMgPerKgPerDay": 6,
+     "dosesPerDay": 4,
+     "frequencyText": "كل 6 ساعات مع الطعام",
+     "durationText": "5 - 7 أيام",
+     "maxSingleDoseMg": 100,
+     "maxDailyDoseMg": 400,
+     "formulaText": "5 - 7 ملغ/كغ/يوم (أطفال) • 100mg مرتين/يوم (بالغين)",
+     "sourceText": "IDSA / AAP",
+     "notes": "لا يُستخدم في التهاب الكلى الصاعد أو قصور كلوي شديد."
+    }
+   ],
+   "contraindications": [
+    "قصور كلوي شديد (CrCl < 30)",
+    "نقص G6PD في الحمل أو حديثي الولادة"
+   ],
+   "interactions": [
+    "Magnesium trisilicate",
+    "Probenecid"
+   ]
+  }
+ ]
+}

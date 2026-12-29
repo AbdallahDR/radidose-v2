@@ -1,9 +1,10 @@
-const CACHE_NAME = 'radidose-v2.4';
+const CACHE_NAME = 'radidose-v3.0';
 const ASSETS = [
   './',
   './index.html',
   './manifest.json?v=2.0',
-  './icon.svg'
+  './icon.svg',
+  './medications.json'
  
  
 ];
@@ -33,18 +34,19 @@ self.addEventListener('fetch', (event) => {
     event.request.mode === 'navigate' ||
     event.request.destination === 'document';
 
-  if (isHtml) {
+  if (isHtml || event.request.url.includes('medications.json')) {
     event.respondWith(
       fetch(event.request)
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+            const key = event.request.url.split('?')[0];
+            caches.open(CACHE_NAME).then((cache) => cache.put(key, copy));
           }
           return response;
         })
         .catch(() =>
-          caches.match(event.request).then((cached) => cached || caches.match('./index.html'))
+          caches.match(event.request, { ignoreSearch: true }).then((cached) => cached || caches.match('./index.html'))
         )
     );
     return;
